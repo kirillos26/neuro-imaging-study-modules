@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Study Modules</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Times New Roman', Times, serif;
+      }
+
+      body {
+        background: #eef2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 30px 20px;
+      }
+
+      .main-container {
+        max-width: 1200px;
+        width: 100%;
+      }
+
+      h1 {
+        font-size: 3rem;
+        color: #1e4a6d;
+        text-align: center;
+        margin-bottom: 15px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        border-bottom: 3px solid #1e4a6d;
+        padding-bottom: 15px;
+      }
+
+      .subtitle {
+        text-align: center;
+        font-size: 1.3rem;
+        color: #2c5a7a;
+        margin-bottom: 50px;
+        font-style: italic;
+      }
+
+      .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 30px;
+        padding: 10px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 24px;
+        box-shadow: 0 12px 30px rgba(0, 30, 50, 0.15);
+        overflow: hidden;
+        transition: transform .2s ease, box-shadow .2s ease;
+        border: 1px solid #cde2d4;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 35px rgba(26, 67, 113, 0.25);
+      }
+
+      .card-header {
+        background: #1e4a6d;
+        color: white;
+        padding: 20px 18px;
+        text-align: center;
+      }
+
+      .card-header h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin: 0;
+        letter-spacing: 1px;
+      }
+
+      .card-body {
+        padding: 25px 20px 20px;
+        background: #f9fbfe;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      .vocab-preview {
+        font-size: 1rem;
+        color: #1e3b4f;
+        line-height: 1.5;
+        flex: 1;
+        margin-bottom: 20px;
+      }
+
+      .vocab-preview strong {
+        color: #1e4a6d;
+        font-weight: 700;
+      }
+
+      .btn {
+        display: inline-block;
+        background: #2a7f62;
+        color: white;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.2rem;
+        padding: 12px 24px;
+        border-radius: 40px;
+        text-align: center;
+        transition: background .15s;
+        border: 1px solid #1e5f48;
+        width: 100%;
+      }
+
+      .btn:hover {
+        background: #1d5e4a;
+      }
+
+      .footer-note {
+        margin-top: 60px;
+        text-align: center;
+        color: #4f6579;
+        font-size: 1rem;
+        border-top: 1px dashed #bacddb;
+        padding-top: 25px;
+      }
+
+      @media(max-width:600px) {
+        h1 {
+          font-size: 2.4rem;
+        }
+
+        .card-header h2 {
+          font-size: 1.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-container">
+      <h1>🥗 Nutrition Study Modules</h1>
+      <div class="subtitle"> Interactive preparation for the Science of Popular Diets course </div>
+      <div class="cards-grid">
+        <!-- Carbohydrates -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Carbohydrates</h2>
+          </div>
+          <div class="card-body">
+            <div class="vocab-preview">
+              <strong>Topics:</strong> monosaccharides, disaccharides, polysaccharides, fiber, starch, glycogen, digestion, macronutrients.
+            </div>
+            <a href="carbohydrates/index.html" class="btn"> Start Module → </a>
+          </div>
+        </div>
+        <!-- Glycemic Index -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Glycemic Index</h2>
+          </div>
+          <div class="card-body">
+            <div class="vocab-preview">
+              <strong>Topics:</strong> glycemic index, glycemic load, blood glucose, digestion speed, carbohydrate quality.
+            </div>
+            <a href="glycemic-load/index.html" class="btn"> Start Module → </a>
+          </div>
+        </div>
+        <!-- Diabetes -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Diabetes</h2>
+          </div>
+          <div class="card-body">
+            <div class="vocab-preview">
+              <strong>Topics:</strong> insulin, pancreas, glucose regulation, type 1 diabetes, type 2 diabetes, insulin resistance.
+            </div>
+            <a href="diabetes/index.html" class="btn"> Start Module → </a>
+          </div>
+        </div>
+        <!-- Cholesterol -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Cholesterol</h2>
+          </div>
+          <div class="card-body">
+            <div class="vocab-preview">
+              <strong>Topics:</strong> LDL, HDL, lipoproteins, atherosclerosis, cardiovascular disease risk.
+            </div>
+            <a href="cholesterol/index.html" class="btn"> Start Module → </a>
+          </div>
+        </div>
+        <!-- Fad Diet Analysis -->
+        <div class="card">
+          <div class="card-header">
+            <h2>Fad Diet Analysis</h2>
+          </div>
+          <div class="card-body">
+            <div class="vocab-preview">
+              <strong>Topics:</strong> fad diets, dietary restriction, nutritional balance, scientific evidence, diet claims.
+            </div>
+            <a href="fad-diets/index.html" class="btn"> Start Module → </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-note"> ⚡ Interactive exercises · vocabulary practice · exam preparation </div>
+    </div>
+  </body>
+</html>
