@@ -200,7 +200,7 @@
             }
             // VOCAB MATCH
             else if (ex.type === 'vocabMatch') {
-                card.innerHTML = `<div class="ex-header"><span class="ex-tag">VOCAB MATCH</span><span class="ex-title">B. Match each word to the correct definition (write the letter a‑l)</span></div>`;
+                card.innerHTML = `<div class="ex-header"><span class="ex-tag">VOCAB MATCH</span><span class="ex-title">B. Relie chaque mot à la définition correcte (écris la lettre a‑l)</span></div>`;
                 
                 // Build definition map from items
                 const defMap = {};
