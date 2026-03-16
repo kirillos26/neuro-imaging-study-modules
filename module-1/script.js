@@ -55,6 +55,27 @@
 			numberOfFields:2,
 			rows:2
 		},
+		
+		{
+			type: "vocabMatch",
+			readingId: "r1",
+			items: (() => {
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k','l'];
+				const shuffled = [...letters];
+
+				for (let i = shuffled.length - 1; i > 0; i--) {
+					const j = Math.floor(Math.random() * (i + 1));
+					[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+				}
+
+				return vocabList.map((v, index) => ({
+					term: v.term,
+					definition: v.definition,
+					correct: shuffled[index]
+				}));
+
+			})()
+		},
 
 		{
 			type: "mcq",
@@ -92,22 +113,6 @@
 			answers: [true, false, true, true]
 		},
 
-        // --- SHORT ANSWER (5 questions) ---
-		{
-			type: "shortAnswer",
-			questions: [
-				"1. Définissez la neuro-imagerie.",
-				"2. Citez quatre techniques d’imagerie utilisées pour explorer le système nerveux central.",
-				"3. Pourquoi l’IRM est-elle considérée comme l’examen de référence ?"
-			],
-
-			sampleAnswers: [
-				"Ensemble des techniques d’imagerie permettant d’étudier le cerveau et le système nerveux.",
-				"Radiographie, scanner (TDM), IRM, angiographie, échographie.",
-				"Parce qu’elle offre une excellente résolution des tissus mous et permet de détecter de nombreuses pathologies."
-			]
-		},
-
         // --- VOCABULARY FILL (using the words in new sentences) ---
 		{
 			type: "bankFill",
@@ -138,6 +143,21 @@
 				"diagnostic",
 				"structure anatomique",
 				"hémorragie intracrânienne"
+			]
+		},
+		
+		{
+			type: "shortAnswer",
+			questions: [
+				"1. Définissez la neuro-imagerie.",
+				"2. Citez quatre techniques d’imagerie utilisées pour explorer le système nerveux central.",
+				"3. Pourquoi l’IRM est-elle considérée comme l’examen de référence ?"
+			],
+
+			sampleAnswers: [
+				"Ensemble des techniques d’imagerie permettant d’étudier le cerveau et le système nerveux.",
+				"Radiographie, scanner (TDM), IRM, angiographie, échographie.",
+				"Parce qu’elle offre une excellente résolution des tissus mous et permet de détecter de nombreuses pathologies."
 			]
 		}
     ];
@@ -283,13 +303,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> What is the unprecedented transformation mentioned? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> How do campaigns distort facts? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> Pourquoi l’imagerie médicale est-elle importante pour l’étude du cerveau ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Quelles techniques d’imagerie peuvent être utilisées pour observer les structures cérébrales ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées au thème de la neuro-imagerie.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {

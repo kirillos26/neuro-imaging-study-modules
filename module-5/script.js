@@ -1,90 +1,100 @@
 (function() {
 
-    const readingPassages = {
-        r1: {
-            title: "Glycemic Index and Glycemic Load",
-            paragraphs: [
+	const readingPassages = {
+		r1: {
+			title: "IRM de diffusion, perfusion et diagnostic de l’AVC",
+			paragraphs: [
 
-                "[1] Carbohydrates affect blood glucose levels differently depending on their chemical structure and how quickly they are digested. Scientists developed the Glycemic Index (GI) to measure how quickly a food raises blood sugar after it is eaten.",
+				"[1] L’imagerie par résonance magnétique permet d’utiliser plusieurs techniques avancées pour analyser le cerveau. Parmi celles-ci, l’imagerie de diffusion et l’imagerie de perfusion jouent un rôle essentiel dans le diagnostic des accidents vasculaires cérébraux.",
 
-                "[2] The glycemic index ranks carbohydrate foods on a scale from 0 to 100. Foods with a high glycemic index cause blood sugar to rise quickly, while foods with a low glycemic index cause a slower, more gradual increase.",
+				"[2] L’imagerie de diffusion étudie les mouvements microscopiques des molécules d’eau dans les tissus biologiques. Ces mouvements sont appelés mouvements browniens.",
 
-                "[3] High glycemic foods include white bread, sugary drinks, and many processed cereals. These foods are digested rapidly and release glucose quickly into the bloodstream.",
+				"[3] Dans un tissu normal, les molécules d’eau se déplacent librement dans toutes les directions. Ce phénomène est appelé diffusion libre.",
 
-                "[4] Low glycemic foods include whole grains, legumes, vegetables, and many fruits. These foods contain fiber and complex carbohydrates that slow digestion and glucose absorption.",
+				"[4] Dans certaines situations pathologiques, le mouvement des molécules d’eau est limité. On parle alors de diffusion restreinte.",
 
-                "[5] Although the glycemic index is useful, it does not consider how much carbohydrate is actually eaten in a serving of food. For this reason, researchers introduced the concept of Glycemic Load.",
+				"[5] Lors d’un accident vasculaire cérébral ischémique, les cellules cérébrales sont privées d’oxygène et d’énergie. Cette situation entraîne un œdème cytotoxique et une restriction de la diffusion.",
 
-                "[6] Glycemic Load (GL) measures the impact of both the quality and the quantity of carbohydrates in food. It combines the glycemic index with the amount of carbohydrates consumed.",
+				"[6] Grâce à l’imagerie de diffusion, les zones touchées par un AVC peuvent être détectées très précocement, parfois seulement quelques minutes après l’ischémie.",
 
-                "[7] Glycemic Load is calculated using the following formula: GL = (Glycemic Index × grams of carbohydrate) ÷ 100.",
+				"[7] Le coefficient apparent de diffusion, appelé ADC, permet de mesurer quantitativement le degré de mobilité des molécules d’eau dans les tissus.",
 
-                "[8] Foods with a high glycemic load can cause large increases in blood glucose levels. Over time, frequent spikes in blood sugar may increase the risk of developing type 2 diabetes.",
+				"[8] L’imagerie de perfusion étudie la circulation sanguine dans le cerveau et permet d’évaluer l’apport sanguin aux tissus cérébraux.",
 
-                "[9] Diets that emphasize low glycemic load foods may help improve blood sugar control and support long-term metabolic health.",
+				"[9] La comparaison entre les images de diffusion et de perfusion permet d’identifier la pénombre ischémique, c’est-à-dire une zone cérébrale encore viable mais menacée.",
 
-                "[10] Understanding glycemic index and glycemic load helps individuals make informed dietary choices and balance their carbohydrate intake."
-            ]
-        }
-    };
+				"[10] Ces techniques avancées sont très importantes pour le diagnostic précoce de l’AVC et pour orienter la prise en charge thérapeutique des patients."
+			]
+		}
+	};
 
-    const vocabList = [{
-            term: "glycemic index",
-            definition: "a ranking of foods based on how quickly they raise blood glucose"
-        },
-        {
-            term: "glycemic load",
-            definition: "a measure that considers both GI and the amount of carbohydrates eaten"
-        },
-        {
-            term: "blood glucose",
-            definition: "the amount of sugar circulating in the bloodstream"
-        },
-        {
-            term: "digestion",
-            definition: "the process of breaking food into smaller molecules"
-        },
-        {
-            term: "absorption",
-            definition: "the movement of nutrients from the digestive tract into the bloodstream"
-        },
-        {
-            term: "processed food",
-            definition: "food that has been altered from its natural state"
-        },
-        {
-            term: "whole grain",
-            definition: "a grain that contains all parts of the grain kernel"
-        },
-        {
-            term: "fiber",
-            definition: "a carbohydrate that cannot be digested"
-        },
-        {
-            term: "carbohydrate",
-            definition: "a macronutrient that provides energy"
-        },
-        {
-            term: "metabolic health",
-            definition: "the body's ability to regulate blood sugar and energy use"
-        }
-    ];
+	const vocabList = [
+
+		{
+			term: "diffusion",
+			definition: "mouvement microscopique des molécules d’eau dans les tissus"
+		},
+		{
+			term: "mouvement brownien",
+			definition: "déplacement aléatoire des molécules dans un liquide"
+		},
+		{
+			term: "diffusion libre",
+			definition: "déplacement normal des molécules d’eau dans un tissu"
+		},
+		{
+			term: "diffusion restreinte",
+			definition: "limitation du mouvement des molécules d’eau"
+		},
+		{
+			term: "AVC ischémique",
+			definition: "interruption de la circulation sanguine dans une partie du cerveau"
+		},
+		{
+			term: "œdème cytotoxique",
+			definition: "gonflement des cellules dû à une souffrance cellulaire"
+		},
+		{
+			term: "coefficient ADC",
+			definition: "mesure quantitative de la diffusion de l’eau dans les tissus"
+		},
+		{
+			term: "perfusion",
+			definition: "circulation du sang dans les tissus"
+		},
+		{
+			term: "pénombre ischémique",
+			definition: "zone cérébrale menacée mais encore récupérable"
+		},
+		{
+			term: "ischémie",
+			definition: "diminution ou arrêt de l’apport sanguin à un tissu"
+		},
+		{
+			term: "tractographie",
+			definition: "technique IRM permettant de visualiser les fibres nerveuses"
+		},
+		{
+			term: "IRM de diffusion",
+			definition: "technique IRM permettant d’étudier le mouvement des molécules d’eau"
+		}
+	];
 
     const exercises = [
 
 		{
 			type: "preview",
 			readingId: "r1",
-			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			label: "A. Avant la lecture, écrivez deux questions auxquelles le texte pourrait répondre.",
 			numberOfFields: 2,
 			rows: 2
 		},
-		
+
 		{
 			type: "vocabMatch",
 			readingId: "r1",
 			items: (() => {
-				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l'];
 				const shuffled = [...letters];
 
 				for (let i = shuffled.length - 1; i > 0; i--) {
@@ -103,89 +113,64 @@
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "1. What does the Glycemic Index measure?",
+			question: "1. Que permet d’étudier l’imagerie de diffusion ?",
 			options: [
-				"Fat content of foods",
-				"How quickly foods raise blood sugar",
-				"Vitamin content",
-				"Protein digestion"
+				"La température du cerveau",
+				"Le mouvement des molécules d’eau",
+				"Le rythme cardiaque",
+				"La pression sanguine"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "2. Which food usually has a high Glycemic Index?",
+			question: "2. Quelle pathologie peut être détectée très précocement grâce à l’IRM de diffusion ?",
 			options: [
-				"Beans",
-				"White bread",
-				"Vegetables",
-				"Lentils"
+				"La grippe",
+				"L’AVC ischémique",
+				"Le diabète",
+				"La pneumonie"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "3. What does Glycemic Load measure?",
+			question: "3. Que représente la pénombre ischémique ?",
 			options: [
-				"Only the glycemic index",
-				"Only carbohydrate quality",
-				"GI and amount of carbohydrates eaten",
-				"Protein and fat intake"
+				"Une zone cérébrale morte",
+				"Une zone cérébrale encore récupérable",
+				"Une fracture du crâne",
+				"Une tumeur cérébrale"
 			],
-			correctIndex: 2
+			correctIndex: 1
 		},
 
 		{
 			type: "truefalse",
-			readingId: "r1",
 			statements: [
-				"1. Glycemic Index measures how quickly foods raise blood sugar.",
-				"2. High GI foods digest slowly.",
-				"3. Glycemic Load includes portion size.",
-				"4. Whole grains often have lower GI than processed grains.",
-				"5. Frequent blood sugar spikes may increase diabetes risk."
+				"1. L’imagerie de diffusion étudie les mouvements des molécules d’eau.",
+				"2. L’AVC ischémique provoque une diffusion restreinte.",
+				"3. L’ADC mesure la diffusion des molécules d’eau.",
+				"4. La pénombre ischémique correspond à une zone cérébrale déjà détruite."
 			],
-			answers: [true, false, true, true, true]
+			answers: [true, true, true, false]
 		},
 
-		{
-			type: "shortAnswer",
-			readingId: "r1",
-			questions: [
-				"1. What is the Glycemic Index?",
-				"2. What is Glycemic Load?",
-				"3. Why is Glycemic Load more useful than Glycemic Index alone?",
-				"4. Give two examples of low GI foods.",
-				"5. Why can high glycemic diets be unhealthy?"
-			],
-
-			sampleAnswers: [
-				"A ranking that measures how quickly foods raise blood glucose levels.",
-				"A measurement that combines GI and the amount of carbohydrates eaten.",
-				"It considers both carbohydrate quality and portion size.",
-				"Examples include beans, vegetables, and whole grains.",
-				"They may cause repeated blood sugar spikes and increase disease risk."
-			]
-		},
-		
 		{
 			type: "bankFill",
 
-			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
+			wordBank: vocabList.map(v => v.term).sort(() => Math.random() - 0.5),
 
 			items: [
 				"La __________ étudie les mouvements microscopiques de l’eau.",
 				"Le __________ correspond au déplacement aléatoire des molécules.",
 				"La __________ correspond au mouvement normal de l’eau.",
 				"La __________ correspond à une limitation de ce mouvement.",
-				"Un __________ correspond à l’obstruction d’un vaisseau cérébral.",
+				"Un __________ correspond à une interruption de la circulation sanguine.",
 				"L’__________ correspond au gonflement des cellules.",
-				"Le __________ mesure la diffusion des molécules d’eau.",
+				"Le __________ mesure la diffusion de l’eau.",
 				"La __________ correspond à la circulation du sang dans les tissus.",
 				"La __________ correspond à une zone cérébrale encore récupérable.",
 				"L’__________ correspond à une diminution de l’apport sanguin."
@@ -206,10 +191,18 @@
 		},
 
 		{
-			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining why Glycemic Load is important for understanding carbohydrate intake.",
-			rows: 7,
-			sampleAnswer: "Glycemic load helps explain how foods affect blood sugar levels because it considers both the glycemic index and the amount of carbohydrates eaten. Foods with high glycemic load can cause large increases in blood glucose levels. Over time, frequent spikes in blood sugar may increase the risk of metabolic diseases such as type 2 diabetes."
+			type: "shortAnswer",
+			questions: [
+				"1. Qu’est-ce que l’imagerie de diffusion ?",
+				"2. Que signifie le coefficient ADC ?",
+				"3. Qu’est-ce que la pénombre ischémique ?"
+			],
+
+			sampleAnswers: [
+				"Technique IRM permettant d’étudier les mouvements microscopiques des molécules d’eau.",
+				"Coefficient apparent de diffusion mesurant la mobilité des molécules d’eau.",
+				"Zone cérébrale encore viable mais menacée lors d’un AVC."
+			]
 		}
 	];
 
@@ -354,13 +347,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> What is the unprecedented transformation mentioned? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> How do campaigns distort facts? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> Comment l’imagerie médicale peut-elle aider à diagnostiquer un AVC ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Quelles informations l’imagerie de diffusion peut-elle donner sur les tissus cérébraux ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées à l’imagerie de l’AVC.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {

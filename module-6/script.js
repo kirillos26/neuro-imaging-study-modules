@@ -4,71 +4,81 @@
     // ------------------------------------------------------------
 	const readingPassages = {
 		r1: {
-			title: "Cholesterol and Cardiovascular Disease",
+			title: "Angiographie cérébrale et radiologie interventionnelle",
 			paragraphs: [
 
-				"[1] Cholesterol is a waxy substance found in the blood and in body cells. It plays an important role in the production of hormones, vitamin D, and substances that help digest food.",
+				"[1] L’angiographie est une technique d’imagerie médicale utilisée pour visualiser les vaisseaux sanguins. Elle permet d’étudier les artères et les veines du cerveau avec une grande précision.",
 
-				"[2] The body produces most of the cholesterol it needs in the liver. However, cholesterol is also obtained from certain foods, particularly animal products.",
+				"[2] L’angiographie cérébrale conventionnelle est également appelée DSA (Digital Subtraction Angiography). Elle consiste à injecter un produit de contraste dans les vaisseaux sanguins afin de les rendre visibles sur les images radiologiques.",
 
-				"[3] Cholesterol travels through the bloodstream in particles called lipoproteins. Two major types are low-density lipoprotein (LDL) and high-density lipoprotein (HDL).",
+				"[3] Pour réaliser cet examen, un cathéter est généralement introduit dans une artère périphérique, souvent l’artère fémorale au niveau de l’aine.",
 
-				"[4] LDL cholesterol is often called 'bad cholesterol' because high levels can lead to the buildup of plaque inside arteries.",
+				"[4] Le cathéter est ensuite guidé sous contrôle radiologique jusqu’aux artères cérébrales. Le produit de contraste est injecté et des images des vaisseaux sont obtenues.",
 
-				"[5] Plaque buildup narrows the arteries and reduces blood flow. This condition is known as atherosclerosis.",
+				"[5] L’angiographie permet de diagnostiquer plusieurs pathologies vasculaires cérébrales comme les anévrismes, les malformations artério-veineuses et certaines thromboses.",
 
-				"[6] HDL cholesterol is known as 'good cholesterol' because it helps remove excess cholesterol from the bloodstream.",
+				"[6] Aujourd’hui, des techniques non invasives sont également utilisées pour étudier les vaisseaux cérébraux, notamment l’angio-scanner et l’angio-IRM.",
 
-				"[7] Diet can influence cholesterol levels. Diets high in saturated fats and trans fats can increase LDL cholesterol.",
+				"[7] L’angio-scanner utilise la tomodensitométrie associée à l’injection d’un produit de contraste pour visualiser les artères cérébrales.",
 
-				"[8] Regular physical activity, healthy eating, and maintaining a healthy weight can improve cholesterol levels.",
+				"[8] L’angio-IRM permet également d’étudier les vaisseaux sans utiliser de rayons X et parfois sans injection de produit de contraste.",
 
-				"[9] High cholesterol is a major risk factor for cardiovascular diseases such as heart attacks and strokes.",
+				"[9] L’angiographie joue aussi un rôle important en radiologie interventionnelle. Elle permet de traiter certaines pathologies vasculaires par voie endovasculaire.",
 
-				"[10] Understanding cholesterol and its role in the body helps individuals make better dietary and lifestyle choices."
+				"[10] Grâce à ces techniques, il est possible de traiter des malformations vasculaires ou d’occlure certains vaisseaux pathologiques sans recourir à une chirurgie ouverte."
 			]
 		}
 	};
 
-	const vocabList = [{
-			term: "cholesterol",
-			definition: "a waxy substance found in blood and body cells"
+	const vocabList = [
+
+		{
+			term: "angiographie",
+			definition: "technique d’imagerie permettant de visualiser les vaisseaux sanguins"
 		},
 		{
-			term: "lipoprotein",
-			definition: "a particle that transports cholesterol through the bloodstream"
+			term: "DSA",
+			definition: "angiographie par soustraction numérique"
 		},
 		{
-			term: "LDL",
-			definition: "low-density lipoprotein often called bad cholesterol"
+			term: "produit de contraste",
+			definition: "substance injectée pour améliorer la visibilité des structures"
 		},
 		{
-			term: "HDL",
-			definition: "high-density lipoprotein known as good cholesterol"
+			term: "cathéter",
+			definition: "tube flexible introduit dans un vaisseau sanguin"
 		},
 		{
-			term: "artery",
-			definition: "a blood vessel that carries blood away from the heart"
+			term: "artère fémorale",
+			definition: "grande artère située dans la cuisse"
 		},
 		{
-			term: "plaque",
-			definition: "a buildup of fat and cholesterol inside artery walls"
+			term: "vaisseau sanguin",
+			definition: "structure transportant le sang dans l’organisme"
 		},
 		{
-			term: "atherosclerosis",
-			definition: "narrowing of arteries caused by plaque buildup"
+			term: "anévrisme",
+			definition: "dilatation anormale d’une artère"
 		},
 		{
-			term: "cardiovascular disease",
-			definition: "diseases affecting the heart and blood vessels"
+			term: "malformation artério-veineuse",
+			definition: "connexion anormale entre une artère et une veine"
 		},
 		{
-			term: "saturated fat",
-			definition: "a type of fat that can increase LDL cholesterol levels"
+			term: "angio-scanner",
+			definition: "scanner utilisé pour visualiser les vaisseaux sanguins"
 		},
 		{
-			term: "risk factor",
-			definition: "a condition that increases the chance of disease"
+			term: "angio-IRM",
+			definition: "IRM utilisée pour étudier les vaisseaux sanguins"
+		},
+		{
+			term: "radiologie interventionnelle",
+			definition: "discipline utilisant l’imagerie pour traiter certaines maladies"
+		},
+		{
+			term: "traitement endovasculaire",
+			definition: "traitement réalisé à l’intérieur des vaisseaux sanguins"
 		}
 	];
 
@@ -77,16 +87,16 @@
 		{
 			type: "preview",
 			readingId: "r1",
-			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			label: "A. Avant la lecture, écrivez deux questions auxquelles le texte pourrait répondre.",
 			numberOfFields: 2,
 			rows: 2
 		},
-		
+
 		{
 			type: "vocabMatch",
 			readingId: "r1",
 			items: (() => {
-				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k','l'];
 				const shuffled = [...letters];
 
 				for (let i = shuffled.length - 1; i > 0; i--) {
@@ -101,109 +111,65 @@
 				}));
 
 			})()
-		},
-
-		{
+		}, {
 			type: "mcq",
-			readingId: "r1",
-			question: "1. What is the main role of cholesterol in the body?",
+			question: "1. Quelle technique permet de visualiser les vaisseaux sanguins ?",
 			options: [
-				"Producing energy",
-				"Producing hormones and aiding digestion",
-				"Building muscle",
-				"Controlling blood pressure"
+				"Radiographie",
+				"Angiographie",
+				"Échographie abdominale",
+				"Endoscopie"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "2. Which type of cholesterol is considered 'bad cholesterol'?",
+			question: "2. Dans quelle artère le cathéter est-il généralement introduit pour une angiographie cérébrale ?",
 			options: [
-				"HDL",
-				"LDL",
-				"Triglycerides",
-				"Glucose"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "3. What does HDL cholesterol do?",
-			options: [
-				"Increases plaque in arteries",
-				"Produces insulin",
-				"Removes excess cholesterol from the bloodstream",
-				"Creates blood glucose"
+				"Artère radiale",
+				"Artère carotide",
+				"Artère fémorale",
+				"Artère pulmonaire"
 			],
 			correctIndex: 2
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "4. What is atherosclerosis?",
+			question: "3. Quelle technique permet d’étudier les vaisseaux cérébraux sans rayons X ?",
 			options: [
-				"Low blood sugar",
-				"Narrowing of arteries caused by plaque buildup",
-				"High insulin levels",
-				"Muscle inflammation"
+				"Angio-IRM",
+				"Radiographie",
+				"Scanner thoracique",
+				"Radiographie pulmonaire"
 			],
-			correctIndex: 1
-		},
-
-		{
+			correctIndex: 0
+		}, {
 			type: "truefalse",
-			readingId: "r1",
 			statements: [
-				"1. Cholesterol is produced by the liver.",
-				"2. LDL cholesterol helps remove cholesterol from the bloodstream.",
-				"3. Plaque buildup can narrow arteries.",
-				"4. HDL cholesterol is considered protective.",
-				"5. High cholesterol increases heart disease risk."
+				"1. L’angiographie permet de visualiser les vaisseaux sanguins.",
+				"2. La DSA signifie Digital Subtraction Angiography.",
+				"3. L’angiographie ne peut être utilisée que pour le diagnostic.",
+				"4. L’angio-scanner utilise la tomodensitométrie."
 			],
-			answers: [true, false, true, true, true]
-		},
-
-		{
-			type: "shortAnswer",
-			readingId: "r1",
-			questions: [
-				"1. What is cholesterol?",
-				"2. What is the difference between LDL and HDL?",
-				"3. What causes atherosclerosis?",
-				"4. How can lifestyle influence cholesterol levels?",
-				"5. Why is high cholesterol dangerous?"
-			],
-
-			sampleAnswers: [
-				"A waxy substance found in blood and body cells.",
-				"LDL contributes to plaque buildup while HDL removes excess cholesterol.",
-				"Plaque buildup inside artery walls.",
-				"Healthy diet, exercise, and weight control can improve cholesterol levels.",
-				"It increases the risk of cardiovascular diseases."
-			]
-		},
-		
-		{
+			answers: [true, true, false, true]
+		}, {
 			type: "bankFill",
 
-			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
+			wordBank: vocabList.map(v => v.term).sort(() => Math.random() - 0.5),
 
 			items: [
 				"L’__________ permet de visualiser les vaisseaux sanguins.",
 				"La __________ signifie Digital Subtraction Angiography.",
-				"Le __________ est injecté pour améliorer la visibilité des vaisseaux.",
-				"Un __________ est un tube introduit dans un vaisseau sanguin.",
+				"Le __________ est injecté pour améliorer la visibilité.",
+				"Un __________ est un tube introduit dans un vaisseau.",
 				"L’__________ est souvent utilisée pour introduire le cathéter.",
 				"Un __________ transporte le sang dans l’organisme.",
 				"Un __________ correspond à une dilatation d’une artère.",
-				"Une __________ correspond à une connexion anormale entre artère et veine.",
+				"Une __________ est une connexion anormale entre artère et veine.",
 				"L’__________ permet d’étudier les vaisseaux par scanner.",
-				"Le __________ est réalisé à l’intérieur des vaisseaux sanguins."
+				"L’__________ correspond au traitement réalisé à l’intérieur des vaisseaux."
 			],
 
 			correctWords: [
@@ -218,13 +184,19 @@
 				"angio-scanner",
 				"traitement endovasculaire"
 			]
-		},
+		}, {
+			type: "shortAnswer",
+			questions: [
+				"1. Qu’est-ce que l’angiographie ?",
+				"2. Quel est le rôle du produit de contraste ?",
+				"3. Citez deux pathologies étudiées par l’angiographie cérébrale."
+			],
 
-		{
-			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining why HDL cholesterol is considered beneficial for heart health.",
-			rows: 7,
-			sampleAnswer: "HDL cholesterol is often called good cholesterol because it helps remove excess cholesterol from the bloodstream. By transporting cholesterol back to the liver, HDL helps prevent plaque buildup in arteries. This process reduces the risk of atherosclerosis and cardiovascular disease. Maintaining healthy HDL levels through exercise and diet can improve heart health."
+			sampleAnswers: [
+				"Technique d’imagerie permettant de visualiser les vaisseaux sanguins.",
+				"Il permet de rendre les vaisseaux visibles sur les images radiologiques.",
+				"Anévrismes, malformations artério-veineuses, thromboses."
+			]
 		}
 
 	];
@@ -366,13 +338,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> Why is there division over urban growth? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> What criteria might both sides agree on? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> Comment les médecins peuvent-ils visualiser les vaisseaux sanguins du cerveau ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Quelles anomalies vasculaires peuvent être détectées grâce à l’angiographie ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées à l’imagerie vasculaire.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {

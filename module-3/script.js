@@ -4,71 +4,81 @@
     // ------------------------------------------------------------
 	const readingPassages = {
 		r1: {
-			title: "Diabetes: Blood Glucose and Insulin",
+			title: "Tomodensitométrie (Scanner) du système nerveux central",
 			paragraphs: [
 
-				"[1] Diabetes mellitus is a disease characterized by high levels of glucose in the bloodstream. Glucose is a type of sugar that provides energy for the body’s cells.",
+				"[1] La tomodensitométrie, également appelée scanner ou TDM, est une technique d’imagerie médicale utilisant les rayons X pour produire des images en coupes du corps humain. Elle permet d’obtenir des images détaillées des structures internes.",
 
-				"[2] When carbohydrates are eaten, they are broken down into glucose during digestion. This glucose enters the bloodstream and must be transported into body cells to be used for energy.",
+				"[2] Le scanner est devenu un examen essentiel dans l’exploration du système nerveux central. Il est particulièrement utile dans les situations d’urgence, notamment lors des traumatismes crâniens.",
 
-				"[3] The hormone insulin helps move glucose from the blood into body cells. Insulin is produced by specialized cells in the pancreas.",
+				"[3] Grâce aux coupes fines et aux reconstructions multiplanaires, le scanner permet une excellente visualisation des structures osseuses du crâne et de la colonne vertébrale.",
 
-				"[4] In healthy individuals, insulin allows glucose to enter cells and keeps blood glucose levels within a normal range.",
+				"[4] Il permet également d’explorer le parenchyme cérébral et de détecter rapidement certaines pathologies comme les hémorragies intracrâniennes, les hématomes ou les fractures.",
 
-				"[5] Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas. As a result, the body produces little or no insulin.",
+				"[5] Le scanner est souvent l’examen de première intention dans l’évaluation des patients présentant un traumatisme crânien ou un déficit neurologique aigu.",
 
-				"[6] People with type 1 diabetes must take insulin injections or use insulin pumps to regulate blood glucose levels.",
+				"[6] Il existe différents types d’acquisition en tomodensitométrie. Les plus utilisés sont l’acquisition séquentielle et l’acquisition hélicoïdale.",
 
-				"[7] Type 2 diabetes is the most common form of diabetes. In this condition, the body either does not produce enough insulin or the cells become resistant to insulin.",
+				"[7] Les reconstructions bidimensionnelles et tridimensionnelles permettent une analyse plus précise des lésions et facilitent la planification de certaines interventions chirurgicales.",
 
-				"[8] Risk factors for type 2 diabetes include obesity, physical inactivity, poor diet, and genetic predisposition.",
+				"[8] Le scanner présente plusieurs avantages : rapidité d’exécution, large disponibilité et excellente résolution pour l’étude des structures osseuses.",
 
-				"[9] If diabetes is not properly managed, it can lead to complications such as heart disease, kidney damage, nerve damage, and vision problems.",
+				"[9] Cependant, il présente aussi certaines limites. L’exposition aux rayons X constitue un risque potentiel et la visualisation des tissus mous est moins précise que celle obtenue avec l’IRM.",
 
-				"[10] Healthy eating, regular physical activity, and maintaining a healthy weight can help reduce the risk of developing type 2 diabetes."
+				"[10] Malgré ces limites, la tomodensitométrie reste un outil indispensable dans la prise en charge des urgences neurologiques et dans l’évaluation de nombreuses pathologies cérébrales."
 			]
 		}
 	};
 
-	const vocabList = [{
-			term: "diabetes",
-			definition: "a disease characterized by high blood glucose levels"
+	const vocabList = [
+
+		{
+			term: "tomodensitométrie",
+			definition: "technique d’imagerie médicale appelée scanner utilisant les rayons X en coupes"
 		},
 		{
-			term: "glucose",
-			definition: "a sugar in the blood used by cells for energy"
+			term: "scanner",
+			definition: "appareil permettant de réaliser une tomodensitométrie"
 		},
 		{
-			term: "insulin",
-			definition: "a hormone that helps glucose enter body cells"
+			term: "coupe tomographique",
+			definition: "image en section transversale du corps"
 		},
 		{
-			term: "pancreas",
-			definition: "an organ that produces insulin"
+			term: "parenchyme cérébral",
+			definition: "tissu fonctionnel du cerveau"
 		},
 		{
-			term: "insulin resistance",
-			definition: "when body cells do not respond properly to insulin"
+			term: "traumatisme crânien",
+			definition: "lésion du crâne ou du cerveau provoquée par un choc"
 		},
 		{
-			term: "type 1 diabetes",
-			definition: "a condition where the body produces little or no insulin"
+			term: "hémorragie intracrânienne",
+			definition: "saignement à l’intérieur du crâne"
 		},
 		{
-			term: "type 2 diabetes",
-			definition: "a condition where the body becomes resistant to insulin"
+			term: "hématome",
+			definition: "accumulation de sang en dehors des vaisseaux"
 		},
 		{
-			term: "blood glucose",
-			definition: "the amount of sugar circulating in the bloodstream"
+			term: "acquisition hélicoïdale",
+			definition: "technique de scanner permettant une acquisition continue des images"
 		},
 		{
-			term: "hormone",
-			definition: "a chemical messenger produced by glands in the body"
+			term: "reconstruction 3D",
+			definition: "représentation tridimensionnelle obtenue à partir des images scanner"
 		},
 		{
-			term: "risk factor",
-			definition: "a condition or behavior that increases disease risk"
+			term: "résolution osseuse",
+			definition: "capacité à visualiser précisément les structures osseuses"
+		},
+		{
+			term: "déficit neurologique",
+			definition: "altération d’une fonction du système nerveux"
+		},
+		{
+			term: "examen de première intention",
+			definition: "premier examen réalisé pour orienter le diagnostic"
 		}
 	];
 
@@ -77,7 +87,7 @@
 		{
 			type: "preview",
 			readingId: "r1",
-			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			label: "A. Avant la lecture, écrivez deux questions auxquelles le texte pourrait répondre.",
 			numberOfFields: 2,
 			rows: 2
 		},
@@ -86,7 +96,7 @@
 			type: "vocabMatch",
 			readingId: "r1",
 			items: (() => {
-				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k','l'];
 				const shuffled = [...letters];
 
 				for (let i = shuffled.length - 1; i > 0; i--) {
@@ -102,104 +112,66 @@
 
 			})()
 		},
-
+		
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "1. What is the main function of insulin?",
+			question: "1. Quelle technologie est utilisée par le scanner ?",
 			options: [
-				"Break down carbohydrates",
-				"Transport glucose into body cells",
-				"Produce glucose in the liver",
-				"Destroy bacteria"
+				"Ultrasons",
+				"Rayons X",
+				"Champ magnétique",
+				"Ondes radio"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "2. Which organ produces insulin?",
+			question: "2. Dans quelle situation le scanner est-il particulièrement utilisé ?",
 			options: [
-				"Liver",
-				"Kidney",
-				"Pancreas",
-				"Heart"
+				"Consultation dentaire",
+				"Urgence neurologique",
+				"Examen dermatologique",
+				"Examen ophtalmologique"
+			],
+			correctIndex: 1
+		},
+
+		{
+			type: "mcq",
+			question: "3. Quel est l’un des principaux avantages du scanner ?",
+			options: [
+				"Absence totale de rayonnement",
+				"Examen très lent",
+				"Rapidité d’exécution",
+				"Aucune image en coupe"
 			],
 			correctIndex: 2
 		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "3. What happens in type 1 diabetes?",
-			options: [
-				"The body produces too much insulin",
-				"The immune system destroys insulin-producing cells",
-				"The liver stops producing glucose",
-				"The pancreas produces extra glucose"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "4. Which condition describes insulin resistance?",
-			options: [
-				"Type 1 diabetes",
-				"Type 2 diabetes",
-				"Gestational diabetes",
-				"Hypoglycemia"
-			],
-			correctIndex: 1
-		},
-
+		
 		{
 			type: "truefalse",
-			readingId: "r1",
 			statements: [
-				"1. Glucose provides energy for body cells.",
-				"2. Insulin helps move glucose into cells.",
-				"3. Type 1 diabetes occurs when the immune system destroys insulin-producing cells.",
-				"4. Type 2 diabetes is the least common type.",
-				"5. Healthy lifestyle habits can reduce diabetes risk."
+				"1. La tomodensitométrie utilise les rayons X.",
+				"2. Le scanner est souvent utilisé dans les traumatismes crâniens.",
+				"3. Le scanner ne peut pas montrer les fractures.",
+				"4. L’IRM visualise mieux les tissus mous que le scanner."
 			],
-			answers: [true, true, true, false, true]
-		},
-
-		{
-			type: "shortAnswer",
-			readingId: "r1",
-			questions: [
-				"1. What is diabetes?",
-				"2. What role does insulin play in the body?",
-				"3. What causes type 1 diabetes?",
-				"4. What is insulin resistance?",
-				"5. Name two lifestyle factors that increase diabetes risk."
-			],
-
-			sampleAnswers: [
-				"A disease characterized by high blood glucose levels.",
-				"Insulin helps glucose move from the bloodstream into body cells.",
-				"The immune system destroys insulin-producing cells in the pancreas.",
-				"When body cells do not respond properly to insulin.",
-				"Poor diet, obesity, and physical inactivity."
-			]
+			answers: [true, true, false, true]
 		},
 		
 		{
 			type: "bankFill",
 
-			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
+			wordBank: vocabList.map(v => v.term),
 
 			items: [
 				"La __________ est aussi appelée scanner.",
-				"Le __________ permet de réaliser cet examen.",
+				"Le __________ permet de réaliser la tomodensitométrie.",
 				"Une __________ correspond à une image en coupe du corps.",
 				"Le __________ est le tissu fonctionnel du cerveau.",
 				"Un __________ correspond à une lésion du crâne ou du cerveau.",
-				"Une __________ correspond à un saignement intracrânien.",
+				"Une __________ est un saignement dans le crâne.",
 				"Un __________ correspond à une accumulation de sang.",
 				"L’__________ permet une acquisition continue des images.",
 				"La __________ permet d’obtenir une image tridimensionnelle.",
@@ -219,12 +191,20 @@
 				"déficit neurologique"
 			]
 		},
-
+		
 		{
-			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining the difference between type 1 and type 2 diabetes.",
-			rows: 7,
-			sampleAnswer: "Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas, preventing the body from producing insulin. People with type 1 diabetes must take insulin to regulate blood glucose levels. Type 2 diabetes occurs when the body becomes resistant to insulin or does not produce enough insulin. Lifestyle factors such as diet and physical activity often influence type 2 diabetes risk."
+			type: "shortAnswer",
+			questions: [
+				"1. Qu’est-ce que la tomodensitométrie ?",
+				"2. Citez deux avantages du scanner.",
+				"3. Dans quelles situations le scanner est-il souvent utilisé en neurologie ?"
+			],
+
+			sampleAnswers: [
+				"Technique d’imagerie médicale utilisant les rayons X pour produire des images en coupe du corps.",
+				"Rapidité d’exécution, disponibilité, excellente visualisation des structures osseuses.",
+				"Traumatismes crâniens, suspicion d’hémorragie intracrânienne, urgences neurologiques."
+			]
 		}
 
 	];
@@ -366,13 +346,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> How has the way people form bonds changed? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> What is one controversy mentioned? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> Pourquoi le scanner est-il souvent utilisé dans les situations d’urgence neurologique ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Quels types de lésions cérébrales peuvent être détectés grâce au scanner ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées à la tomodensitométrie.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {

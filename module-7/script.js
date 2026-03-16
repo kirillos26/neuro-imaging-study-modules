@@ -4,71 +4,81 @@
     // ------------------------------------------------------------
 	const readingPassages = {
 		r1: {
-			title: "Diabetes: Blood Glucose and Insulin",
+			title: "Échographie et Doppler en imagerie médicale",
 			paragraphs: [
 
-				"[1] Diabetes mellitus is a disease characterized by high levels of glucose in the bloodstream. Glucose is a type of sugar that provides energy for the body’s cells.",
+				"[1] L’échographie est une technique d’imagerie médicale utilisant des ultrasons pour produire des images des structures internes du corps. Les ultrasons sont des ondes acoustiques dont la fréquence est supérieure à celle des sons audibles.",
 
-				"[2] When carbohydrates are eaten, they are broken down into glucose during digestion. This glucose enters the bloodstream and must be transported into body cells to be used for energy.",
+				"[2] Dans un examen échographique, un appareil appelé échographe émet des ultrasons qui traversent les tissus du corps. Une partie de ces ondes est réfléchie par les structures internes et renvoyée vers la sonde.",
 
-				"[3] The hormone insulin helps move glucose from the blood into body cells. Insulin is produced by specialized cells in the pancreas.",
+				"[3] Les échos reçus par la sonde sont convertis en signaux électriques et analysés par un ordinateur qui reconstruit une image sur l’écran.",
 
-				"[4] In healthy individuals, insulin allows glucose to enter cells and keeps blood glucose levels within a normal range.",
+				"[4] Les ultrasons se propagent dans les tissus avec une vitesse moyenne d’environ 1540 mètres par seconde dans les tissus mous du corps humain.",
 
-				"[5] Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas. As a result, the body produces little or no insulin.",
+				"[5] L’échographie présente plusieurs avantages : elle est non invasive, ne produit pas de rayonnements ionisants et peut être répétée sans risque pour le patient.",
 
-				"[6] People with type 1 diabetes must take insulin injections or use insulin pumps to regulate blood glucose levels.",
+				"[6] Cependant, l’échographie possède aussi certaines limites. Les structures osseuses et l’air empêchent la propagation correcte des ultrasons et peuvent limiter l’analyse de certaines régions du corps.",
 
-				"[7] Type 2 diabetes is the most common form of diabetes. In this condition, the body either does not produce enough insulin or the cells become resistant to insulin.",
+				"[7] Plusieurs modes d’imagerie existent en échographie, notamment le mode A, le mode B et le mode TM.",
 
-				"[8] Risk factors for type 2 diabetes include obesity, physical inactivity, poor diet, and genetic predisposition.",
+				"[8] Le mode B est le mode le plus utilisé en échographie médicale. Il permet d’obtenir des images bidimensionnelles des organes.",
 
-				"[9] If diabetes is not properly managed, it can lead to complications such as heart disease, kidney damage, nerve damage, and vision problems.",
+				"[9] Le Doppler est une technique associée à l’échographie qui permet d’étudier la circulation du sang dans les vaisseaux.",
 
-				"[10] Healthy eating, regular physical activity, and maintaining a healthy weight can help reduce the risk of developing type 2 diabetes."
+				"[10] Le Doppler transcrânien permet notamment de mesurer la vitesse du flux sanguin dans certaines artères cérébrales et constitue un outil utile dans l’exploration de certaines pathologies neurologiques."
 			]
 		}
 	};
 
-	const vocabList = [{
-			term: "diabetes",
-			definition: "a disease characterized by high blood glucose levels"
+	const vocabList = [
+
+		{
+			term: "échographie",
+			definition: "technique d’imagerie utilisant des ultrasons"
 		},
 		{
-			term: "glucose",
-			definition: "a sugar in the blood used by cells for energy"
+			term: "ultrasons",
+			definition: "ondes acoustiques de haute fréquence utilisées en médecine"
 		},
 		{
-			term: "insulin",
-			definition: "a hormone that helps glucose enter body cells"
+			term: "échographe",
+			definition: "appareil utilisé pour réaliser une échographie"
 		},
 		{
-			term: "pancreas",
-			definition: "an organ that produces insulin"
+			term: "sonde",
+			definition: "transducteur émettant et recevant les ultrasons"
 		},
 		{
-			term: "insulin resistance",
-			definition: "when body cells do not respond properly to insulin"
+			term: "onde acoustique",
+			definition: "vibration mécanique se propageant dans un milieu"
 		},
 		{
-			term: "type 1 diabetes",
-			definition: "a condition where the body produces little or no insulin"
+			term: "mode B",
+			definition: "mode échographique produisant une image bidimensionnelle"
 		},
 		{
-			term: "type 2 diabetes",
-			definition: "a condition where the body becomes resistant to insulin"
+			term: "mode A",
+			definition: "mode échographique unidimensionnel représenté par des pics"
 		},
 		{
-			term: "blood glucose",
-			definition: "the amount of sugar circulating in the bloodstream"
+			term: "mode TM",
+			definition: "mode échographique étudiant les mouvements au cours du temps"
 		},
 		{
-			term: "hormone",
-			definition: "a chemical messenger produced by glands in the body"
+			term: "Doppler",
+			definition: "technique permettant d’étudier la circulation sanguine"
 		},
 		{
-			term: "risk factor",
-			definition: "a condition or behavior that increases disease risk"
+			term: "flux sanguin",
+			definition: "circulation du sang dans les vaisseaux"
+		},
+		{
+			term: "Doppler transcrânien",
+			definition: "examen Doppler permettant d’étudier les artères cérébrales"
+		},
+		{
+			term: "transducteur",
+			definition: "dispositif convertissant les ultrasons en signaux électriques"
 		}
 	];
 
@@ -77,7 +87,7 @@
 		{
 			type: "preview",
 			readingId: "r1",
-			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			label: "A. Avant la lecture, écrivez deux questions auxquelles le texte pourrait répondre.",
 			numberOfFields: 2,
 			rows: 2
 		},
@@ -86,7 +96,7 @@
 			type: "vocabMatch",
 			readingId: "r1",
 			items: (() => {
-				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k','l'];
 				const shuffled = [...letters];
 
 				for (let i = shuffled.length - 1; i > 0; i--) {
@@ -105,104 +115,62 @@
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "1. What is the main function of insulin?",
+			question: "1. Quelle technologie est utilisée en échographie ?",
 			options: [
-				"Break down carbohydrates",
-				"Transport glucose into body cells",
-				"Produce glucose in the liver",
-				"Destroy bacteria"
+				"Rayons X",
+				"Ultrasons",
+				"Champ magnétique",
+				"Rayons gamma"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "2. Which organ produces insulin?",
+			question: "2. Quel appareil est utilisé pour réaliser une échographie ?",
 			options: [
-				"Liver",
-				"Kidney",
-				"Pancreas",
-				"Heart"
+				"Scanner",
+				"IRM",
+				"Échographe",
+				"Radiographie"
 			],
 			correctIndex: 2
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "3. What happens in type 1 diabetes?",
+			question: "3. Que permet d’étudier la technique Doppler ?",
 			options: [
-				"The body produces too much insulin",
-				"The immune system destroys insulin-producing cells",
-				"The liver stops producing glucose",
-				"The pancreas produces extra glucose"
+				"La température corporelle",
+				"La circulation sanguine",
+				"La densité osseuse",
+				"La pression artérielle"
 			],
 			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "4. Which condition describes insulin resistance?",
-			options: [
-				"Type 1 diabetes",
-				"Type 2 diabetes",
-				"Gestational diabetes",
-				"Hypoglycemia"
-			],
-			correctIndex: 1
-		},
-
-		{
+		}, {
 			type: "truefalse",
-			readingId: "r1",
 			statements: [
-				"1. Glucose provides energy for body cells.",
-				"2. Insulin helps move glucose into cells.",
-				"3. Type 1 diabetes occurs when the immune system destroys insulin-producing cells.",
-				"4. Type 2 diabetes is the least common type.",
-				"5. Healthy lifestyle habits can reduce diabetes risk."
+				"1. L’échographie utilise des ultrasons.",
+				"2. Les ultrasons sont des ondes acoustiques.",
+				"3. L’échographie utilise des rayons X.",
+				"4. Le Doppler permet d’étudier le flux sanguin."
 			],
-			answers: [true, true, true, false, true]
-		},
-
-		{
-			type: "shortAnswer",
-			readingId: "r1",
-			questions: [
-				"1. What is diabetes?",
-				"2. What role does insulin play in the body?",
-				"3. What causes type 1 diabetes?",
-				"4. What is insulin resistance?",
-				"5. Name two lifestyle factors that increase diabetes risk."
-			],
-
-			sampleAnswers: [
-				"A disease characterized by high blood glucose levels.",
-				"Insulin helps glucose move from the bloodstream into body cells.",
-				"The immune system destroys insulin-producing cells in the pancreas.",
-				"When body cells do not respond properly to insulin.",
-				"Poor diet, obesity, and physical inactivity."
-			]
-		},
-		
-		{
+			answers: [true, true, false, true]
+		}, {
 			type: "bankFill",
 
-			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
+			wordBank: vocabList.map(v => v.term).sort(() => Math.random() - 0.5),
 
 			items: [
 				"L’__________ utilise des ultrasons pour produire des images.",
 				"Les __________ sont des ondes acoustiques de haute fréquence.",
-				"L’__________ est l’appareil utilisé pour réaliser cet examen.",
+				"L’__________ est l’appareil utilisé pour réaliser l’examen.",
 				"La __________ émet et reçoit les ultrasons.",
-				"Une __________ correspond à une vibration mécanique.",
+				"Une __________ est une vibration mécanique.",
 				"Le __________ produit une image bidimensionnelle.",
 				"Le __________ produit une représentation unidimensionnelle.",
 				"Le __________ étudie les mouvements au cours du temps.",
-				"Le __________ permet d’étudier la circulation sanguine.",
+				"Le __________ permet d’étudier le flux sanguin.",
 				"Le __________ permet d’étudier certaines artères cérébrales."
 			],
 
@@ -218,13 +186,19 @@
 				"Doppler",
 				"Doppler transcrânien"
 			]
-		},
+		}, {
+			type: "shortAnswer",
+			questions: [
+				"1. Qu’est-ce que l’échographie ?",
+				"2. Quel est le rôle du Doppler en imagerie médicale ?",
+				"3. Citez un avantage et une limite de l’échographie."
+			],
 
-		{
-			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining the difference between type 1 and type 2 diabetes.",
-			rows: 7,
-			sampleAnswer: "Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas, preventing the body from producing insulin. People with type 1 diabetes must take insulin to regulate blood glucose levels. Type 2 diabetes occurs when the body becomes resistant to insulin or does not produce enough insulin. Lifestyle factors such as diet and physical activity often influence type 2 diabetes risk."
+			sampleAnswers: [
+				"Technique d’imagerie médicale utilisant des ultrasons pour visualiser les organes.",
+				"Le Doppler permet d’étudier la circulation sanguine dans les vaisseaux.",
+				"Avantage : absence de rayonnements ionisants. Limite : difficulté à explorer les structures derrière l’os ou l’air."
+			]
 		}
 
 	];
@@ -366,13 +340,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> How has the way people form bonds changed? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> What is one controversy mentioned? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> Comment les ultrasons permettent-ils de produire des images en médecine ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Que peut-on apprendre sur la circulation sanguine grâce à la technique Doppler ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées à l’échographie.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {

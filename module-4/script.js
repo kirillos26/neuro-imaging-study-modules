@@ -2,71 +2,81 @@
 
 	const readingPassages = {
 		r1: {
-			title: "Understanding Fad Diets",
+			title: "Imagerie par Résonance Magnétique (IRM)",
 			paragraphs: [
 
-				"[1] Fad diets are eating patterns that promise rapid weight loss or dramatic health benefits but often lack strong scientific evidence.",
+				"[1] L’imagerie par résonance magnétique, appelée IRM, est une technique d’imagerie médicale utilisant un champ magnétique puissant et des ondes radio pour produire des images détaillées du corps humain.",
 
-				"[2] Many fad diets eliminate certain food groups or emphasize one type of food. Examples include very low-carbohydrate diets, extremely low-fat diets, or diets focused on specific food combinations.",
+				"[2] L’IRM est considérée comme l’examen de référence pour l’exploration du système nerveux central. Elle permet d’obtenir des images très précises du cerveau, de la moelle épinière et des structures environnantes.",
 
-				"[3] These diets often become popular because they promise quick results. However, many of these claims are not supported by long-term research.",
+				"[3] Contrairement au scanner, l’IRM n’utilise pas de rayons X. Elle repose sur les propriétés magnétiques des atomes d’hydrogène présents dans les tissus du corps.",
 
-				"[4] Some fad diets can lead to short-term weight loss because they reduce calorie intake. However, weight loss may not be sustainable over time.",
+				"[4] L’IRM permet une excellente visualisation des tissus mous. Elle est donc particulièrement utile pour diagnostiquer de nombreuses pathologies neurologiques.",
 
-				"[5] Restrictive diets may also lead to nutrient deficiencies if important food groups are eliminated.",
+				"[5] Plusieurs séquences IRM sont utilisées pour analyser les tissus cérébraux. Les plus courantes sont les séquences T1, T2 et FLAIR.",
 
-				"[6] Nutrition experts recommend balanced diets that include a variety of foods such as fruits, vegetables, whole grains, lean proteins, and healthy fats.",
+				"[6] La séquence T1 est utile pour l’étude de l’anatomie cérébrale et pour l’analyse des structures normales du cerveau.",
 
-				"[7] Scientific research shows that long-term health depends on sustainable lifestyle habits rather than extreme diet patterns.",
+				"[7] La séquence T2 met en évidence les anomalies des tissus, notamment les lésions inflammatoires, les œdèmes ou certaines tumeurs.",
 
-				"[8] When evaluating a diet, it is important to examine scientific evidence, nutritional balance, and potential health risks.",
+				"[8] La séquence FLAIR permet de mieux visualiser certaines lésions en supprimant le signal du liquide céphalo-rachidien.",
 
-				"[9] Diets that promote rapid weight loss, require expensive supplements, or eliminate entire food groups should be carefully evaluated.",
+				"[9] L’IRM peut également utiliser des techniques avancées comme l’imagerie de diffusion, la perfusion ou la spectroscopie pour analyser les fonctions cérébrales.",
 
-				"[10] Understanding how to critically analyze diet claims helps individuals make informed decisions about nutrition and health."
+				"[10] Grâce à ces nombreuses séquences et techniques, l’IRM permet une analyse très complète du cerveau et joue un rôle essentiel dans le diagnostic et la surveillance des maladies neurologiques."
 			]
 		}
 	};
 
-	const vocabList = [{
-			term: "fad diet",
-			definition: "a diet that promises quick results but lacks scientific support"
+	const vocabList = [
+
+		{
+			term: "IRM",
+			definition: "imagerie par résonance magnétique utilisant un champ magnétique et des ondes radio"
 		},
 		{
-			term: "nutrient deficiency",
-			definition: "a lack of essential vitamins or minerals in the body"
+			term: "champ magnétique",
+			definition: "champ physique utilisé par l’IRM pour produire des images"
 		},
 		{
-			term: "balanced diet",
-			definition: "a diet that includes a variety of foods and nutrients"
+			term: "onde radio",
+			definition: "signal électromagnétique utilisé pour générer les images IRM"
 		},
 		{
-			term: "restriction",
-			definition: "limiting or eliminating certain foods from the diet"
+			term: "tissu mou",
+			definition: "tissu non osseux comme le cerveau ou les muscles"
 		},
 		{
-			term: "scientific evidence",
-			definition: "information supported by scientific research and studies"
+			term: "séquence IRM",
+			definition: "type de réglage utilisé pour obtenir différentes images"
 		},
 		{
-			term: "sustainable",
-			definition: "able to be maintained long-term without harm"
+			term: "séquence T1",
+			definition: "séquence IRM utilisée pour étudier l’anatomie cérébrale"
 		},
 		{
-			term: "calorie",
-			definition: "a unit that measures the energy provided by food"
+			term: "séquence T2",
+			definition: "séquence IRM permettant de visualiser certaines lésions"
 		},
 		{
-			term: "nutrition",
-			definition: "the process of obtaining nutrients from food"
+			term: "FLAIR",
+			definition: "séquence IRM supprimant le signal du liquide céphalo-rachidien"
 		},
 		{
-			term: "health risk",
-			definition: "a factor that increases the chance of disease"
+			term: "liquide céphalo-rachidien",
+			definition: "liquide entourant le cerveau et la moelle épinière"
 		},
 		{
-			term: "diet claim",
-			definition: "a statement about the benefits or effects of a diet"
+			term: "œdème",
+			definition: "accumulation de liquide dans les tissus"
+		},
+		{
+			term: "perfusion",
+			definition: "technique IRM permettant d’étudier la circulation sanguine"
+		},
+		{
+			term: "spectroscopie",
+			definition: "technique IRM analysant la composition chimique des tissus"
 		}
 	];
 
@@ -75,7 +85,7 @@
 		{
 			type: "preview",
 			readingId: "r1",
-			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			label: "A. Avant la lecture, écrivez deux questions auxquelles le texte pourrait répondre.",
 			numberOfFields: 2,
 			rows: 2
 		},
@@ -84,7 +94,7 @@
 			type: "vocabMatch",
 			readingId: "r1",
 			items: (() => {
-				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k','l'];
 				const shuffled = [...letters];
 
 				for (let i = shuffled.length - 1; i > 0; i--) {
@@ -102,88 +112,51 @@
 		},
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "1. What is a fad diet?",
+			question: "1. Quelle technologie est utilisée par l’IRM ?",
 			options: [
-				"A scientifically proven long-term eating pattern",
-				"A diet that promises quick results without strong evidence",
-				"A diet recommended by doctors",
-				"A diet based on balanced nutrition"
+				"Rayons X",
+				"Ultrasons",
+				"Champ magnétique et ondes radio",
+				"Rayonnement gamma"
 			],
-			correctIndex: 1
+			correctIndex: 2
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "2. Why do fad diets often cause short-term weight loss?",
+			question: "2. Quelle séquence IRM est utilisée principalement pour étudier l’anatomie cérébrale ?",
 			options: [
-				"They increase vitamin intake",
-				"They reduce calorie intake",
-				"They increase muscle mass",
-				"They increase fiber intake"
+				"T1",
+				"T2",
+				"FLAIR",
+				"Doppler"
 			],
-			correctIndex: 1
+			correctIndex: 0
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "3. What is a major risk of restrictive diets?",
+			question: "3. Quelle séquence IRM permet de supprimer le signal du liquide céphalo-rachidien ?",
 			options: [
-				"Increased muscle growth",
-				"Nutrient deficiencies",
-				"Improved digestion",
-				"Increased energy levels"
+				"T1",
+				"T2",
+				"FLAIR",
+				"Scanner"
 			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "4. What should be examined when evaluating a diet?",
-			options: [
-				"Only weight loss speed",
-				"Scientific evidence and nutritional balance",
-				"Advertising claims",
-				"Social media popularity"
-			],
-			correctIndex: 1
+			correctIndex: 2
 		},
 
 		{
 			type: "truefalse",
-			readingId: "r1",
 			statements: [
-				"1. Fad diets usually promise rapid weight loss.",
-				"2. Many fad diet claims lack scientific evidence.",
-				"3. Balanced diets include a variety of food groups.",
-				"4. Restrictive diets can lead to nutrient deficiencies.",
-				"5. Sustainable lifestyle habits are important for long-term health."
+				"1. L’IRM utilise des rayons X.",
+				"2. L’IRM est l’examen de référence pour l’étude du cerveau.",
+				"3. La séquence T2 permet de visualiser certaines lésions.",
+				"4. L’IRM peut analyser la circulation sanguine grâce à la perfusion."
 			],
-			answers: [true, true, true, true, true]
+			answers: [false, true, true, true]
 		},
 
-		{
-			type: "shortAnswer",
-			readingId: "r1",
-			questions: [
-				"1. What is a fad diet?",
-				"2. Why are fad diets often popular?",
-				"3. What is one health risk of restrictive diets?",
-				"4. Why is a balanced diet recommended?",
-				"5. What factors should be considered when evaluating diets?"
-			],
-
-			sampleAnswers: [
-				"A diet that promises quick results but lacks scientific evidence.",
-				"They promise rapid weight loss or dramatic health benefits.",
-				"Nutrient deficiencies due to restricted food groups.",
-				"A balanced diet provides all necessary nutrients.",
-				"Scientific evidence, nutritional balance, and health risks."
-			]
-		},
 		
 		{
 			type: "bankFill",
@@ -218,10 +191,18 @@
 		},
 
 		{
-			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining why fad diets are often not recommended by nutrition experts.",
-			rows: 7,
-			sampleAnswer: "Fad diets are often not recommended because they promise rapid weight loss without strong scientific evidence. Many fad diets eliminate important food groups and can lead to nutrient deficiencies. Although they may cause short-term weight loss, the results are often not sustainable. Nutrition experts recommend balanced diets that include a variety of foods and support long-term health."
+			type: "shortAnswer",
+			questions: [
+				"1. Qu’est-ce que l’IRM ?",
+				"2. Citez deux séquences utilisées en IRM.",
+				"3. Pourquoi l’IRM est-elle très utile en neurologie ?"
+			],
+
+			sampleAnswers: [
+				"Technique d’imagerie médicale utilisant un champ magnétique et des ondes radio.",
+				"T1, T2, FLAIR.",
+				"Parce qu’elle permet une excellente visualisation des tissus mous et des lésions cérébrales."
+			]
 		}
 
 	];
@@ -367,13 +348,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> What is the unprecedented transformation mentioned? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> How do campaigns distort facts? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> En quoi l’IRM est-elle différente du scanner pour produire des images du cerveau ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Pourquoi l’IRM est-elle particulièrement utile pour l’étude des tissus mous ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées à l’IRM.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {

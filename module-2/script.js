@@ -3,81 +3,55 @@
     //  D A T A   S T O R A G E   –   modify only this section
     // ------------------------------------------------------------
 	const readingPassages = {
-		r1: {
-			title: "Cholesterol and Cardiovascular Disease",
-			paragraphs: [
+		r1:{
+		title:"Radiographie du crâne et du rachis",
+		paragraphs:[
 
-				"[1] Cholesterol is a waxy substance found in the blood and in body cells. It plays an important role in the production of hormones, vitamin D, and substances that help digest food.",
+		"[1] La radiographie conventionnelle est l’une des premières techniques utilisées en imagerie médicale pour explorer le crâne et le rachis. Elle utilise les rayons X pour produire des images des structures internes du corps.",
 
-				"[2] The body produces most of the cholesterol it needs in the liver. However, cholesterol is also obtained from certain foods, particularly animal products.",
+		"[2] Dans le passé, la radiographie était largement utilisée pour l’exploration du système nerveux central. Cependant, elle est aujourd’hui en grande partie remplacée par des techniques plus performantes comme la tomodensitométrie et l’IRM.",
 
-				"[3] Cholesterol travels through the bloodstream in particles called lipoproteins. Two major types are low-density lipoprotein (LDL) and high-density lipoprotein (HDL).",
+		"[3] L’image radiographique est une image de projection. Les différentes structures anatomiques sont superposées sur l’image finale, ce qui peut rendre l’interprétation difficile.",
 
-				"[4] LDL cholesterol is often called 'bad cholesterol' because high levels can lead to the buildup of plaque inside arteries.",
+		"[4] Pour obtenir une meilleure analyse anatomique, plusieurs incidences radiographiques sont réalisées. Les incidences les plus fréquentes sont l’incidence de face, de profil et certaines incidences spécifiques comme l’incidence de Blondeau.",
 
-				"[5] Plaque buildup narrows the arteries and reduces blood flow. This condition is known as atherosclerosis.",
+		"[5] Les sinus de la face apparaissent progressivement au cours du développement de l’enfant. Les cellules ethmoïdales sont visibles dès la naissance, les sinus maxillaires apparaissent vers 18 mois, les sinus sphénoïdaux vers 3 ans et les sinus frontaux vers 6 à 7 ans.",
 
-				"[6] HDL cholesterol is known as 'good cholesterol' because it helps remove excess cholesterol from the bloodstream.",
+		"[6] La radiographie du crâne peut être utilisée dans certaines situations traumatiques, notamment pour rechercher une fracture des os du crâne.",
 
-				"[7] Diet can influence cholesterol levels. Diets high in saturated fats and trans fats can increase LDL cholesterol.",
+		"[7] Elle peut également être utilisée pour l’étude de certaines pathologies osseuses comme les tumeurs osseuses, les métastases ou les maladies osseuses métaboliques.",
 
-				"[8] Regular physical activity, healthy eating, and maintaining a healthy weight can improve cholesterol levels.",
+		"[8] La radiographie permet aussi d’identifier certains dispositifs médicaux comme les prothèses auditives ou les cathéters de dérivation en cas d’hydrocéphalie.",
 
-				"[9] High cholesterol is a major risk factor for cardiovascular diseases such as heart attacks and strokes.",
+		"[9] Dans l’exploration du rachis, la radiographie permet d’évaluer l’alignement des vertèbres, la présence de fractures ou certaines anomalies des tissus mous prévertébraux.",
 
-				"[10] Understanding cholesterol and its role in the body helps individuals make better dietary and lifestyle choices."
-			]
+		"[10] Malgré ses limites, la radiographie conserve un intérêt dans certaines situations cliniques, notamment dans les contextes d’urgence ou lorsque des techniques plus avancées ne sont pas disponibles."
+		]
 		}
 	};
 
-	const vocabList = [{
-			term: "cholesterol",
-			definition: "a waxy substance found in blood and body cells"
-		},
-		{
-			term: "lipoprotein",
-			definition: "a particle that transports cholesterol through the bloodstream"
-		},
-		{
-			term: "LDL",
-			definition: "low-density lipoprotein often called bad cholesterol"
-		},
-		{
-			term: "HDL",
-			definition: "high-density lipoprotein known as good cholesterol"
-		},
-		{
-			term: "artery",
-			definition: "a blood vessel that carries blood away from the heart"
-		},
-		{
-			term: "plaque",
-			definition: "a buildup of fat and cholesterol inside artery walls"
-		},
-		{
-			term: "atherosclerosis",
-			definition: "narrowing of arteries caused by plaque buildup"
-		},
-		{
-			term: "cardiovascular disease",
-			definition: "diseases affecting the heart and blood vessels"
-		},
-		{
-			term: "saturated fat",
-			definition: "a type of fat that can increase LDL cholesterol levels"
-		},
-		{
-			term: "risk factor",
-			definition: "a condition that increases the chance of disease"
-		}
+	const vocabList = [
+
+		{term:"radiographie",definition:"technique d’imagerie utilisant les rayons X"},
+		{term:"rayons X",definition:"rayonnement utilisé pour produire des images médicales"},
+		{term:"image de projection",definition:"image obtenue par superposition des structures anatomiques"},
+		{term:"incidence radiographique",definition:"position spécifique utilisée pour réaliser une radiographie"},
+		{term:"incidence de Blondeau",definition:"incidence radiographique utilisée pour l’étude des sinus maxillaires"},
+		{term:"sinus",definition:"cavité remplie d’air située dans les os de la face"},
+		{term:"fracture",definition:"rupture ou cassure d’un os"},
+		{term:"rachis",definition:"ensemble des vertèbres formant la colonne vertébrale"},
+		{term:"vertèbre",definition:"os constituant la colonne vertébrale"},
+		{term:"métastase",definition:"propagation d’une tumeur cancéreuse vers d’autres organes"},
+		{term:"pathologie osseuse",definition:"maladie affectant les os"},
+		{term:"hydrocéphalie",definition:"accumulation anormale de liquide dans le cerveau"}
 	];
 
 	const exercises = [
-
+		
 		{
 			type: "preview",
 			readingId: "r1",
-			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			label: "A. Avant la lecture, écrivez deux questions auxquelles le texte pourrait répondre.",
 			numberOfFields: 2,
 			rows: 2
 		},
@@ -86,7 +60,7 @@
 			type: "vocabMatch",
 			readingId: "r1",
 			items: (() => {
-				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k','l'];
 				const shuffled = [...letters];
 
 				for (let i = shuffled.length - 1; i > 0; i--) {
@@ -105,89 +79,52 @@
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "1. What is the main role of cholesterol in the body?",
+			question: "1. Quelle technologie est utilisée pour produire une radiographie ?",
 			options: [
-				"Producing energy",
-				"Producing hormones and aiding digestion",
-				"Building muscle",
-				"Controlling blood pressure"
+				"Ultrasons",
+				"Rayons X",
+				"Champ magnétique",
+				"Ondes radio"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "2. Which type of cholesterol is considered 'bad cholesterol'?",
+			question: "2. Quelle incidence radiographique est utilisée pour étudier les sinus maxillaires ?",
 			options: [
-				"HDL",
-				"LDL",
-				"Triglycerides",
-				"Glucose"
+				"Incidence de profil",
+				"Incidence de Blondeau",
+				"Incidence axiale",
+				"Incidence oblique"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "mcq",
-			readingId: "r1",
-			question: "3. What does HDL cholesterol do?",
+			question: "3. Quelle structure est étudiée dans la radiographie du rachis ?",
 			options: [
-				"Increases plaque in arteries",
-				"Produces insulin",
-				"Removes excess cholesterol from the bloodstream",
-				"Creates blood glucose"
-			],
-			correctIndex: 2
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "4. What is atherosclerosis?",
-			options: [
-				"Low blood sugar",
-				"Narrowing of arteries caused by plaque buildup",
-				"High insulin levels",
-				"Muscle inflammation"
+				"Le foie",
+				"Les vertèbres",
+				"Le cœur",
+				"Les poumons"
 			],
 			correctIndex: 1
 		},
 
 		{
 			type: "truefalse",
-			readingId: "r1",
 			statements: [
-				"1. Cholesterol is produced by the liver.",
-				"2. LDL cholesterol helps remove cholesterol from the bloodstream.",
-				"3. Plaque buildup can narrow arteries.",
-				"4. HDL cholesterol is considered protective.",
-				"5. High cholesterol increases heart disease risk."
+				"1. La radiographie utilise les rayons X.",
+				"2. Les structures anatomiques ne se superposent pas sur une radiographie.",
+				"3. La radiographie peut être utilisée pour détecter des fractures.",
+				"4. Le rachis correspond à la colonne vertébrale."
 			],
-			answers: [true, false, true, true, true]
+			answers: [true, false, true, true]
 		},
 
-		{
-			type: "shortAnswer",
-			readingId: "r1",
-			questions: [
-				"1. What is cholesterol?",
-				"2. What is the difference between LDL and HDL?",
-				"3. What causes atherosclerosis?",
-				"4. How can lifestyle influence cholesterol levels?",
-				"5. Why is high cholesterol dangerous?"
-			],
-
-			sampleAnswers: [
-				"A waxy substance found in blood and body cells.",
-				"LDL contributes to plaque buildup while HDL removes excess cholesterol.",
-				"Plaque buildup inside artery walls.",
-				"Healthy diet, exercise, and weight control can improve cholesterol levels.",
-				"It increases the risk of cardiovascular diseases."
-			]
-		},
-		
+				
 		{
 			type: "bankFill",
 
@@ -221,10 +158,18 @@
 		},
 
 		{
-			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining why HDL cholesterol is considered beneficial for heart health.",
-			rows: 7,
-			sampleAnswer: "HDL cholesterol is often called good cholesterol because it helps remove excess cholesterol from the bloodstream. By transporting cholesterol back to the liver, HDL helps prevent plaque buildup in arteries. This process reduces the risk of atherosclerosis and cardiovascular disease. Maintaining healthy HDL levels through exercise and diet can improve heart health."
+			type: "shortAnswer",
+			questions: [
+				"1. Qu’est-ce qu’une radiographie ?",
+				"2. Pourquoi la radiographie présente-t-elle des limites dans l’étude du cerveau ?",
+				"3. Citez deux indications de la radiographie du crâne."
+			],
+
+			sampleAnswers: [
+				"Technique d’imagerie utilisant les rayons X pour visualiser les structures internes.",
+				"Parce que les structures se superposent sur l’image et les tissus mous sont mal visualisés.",
+				"Recherche de fractures du crâne, exploration des sinus, étude des pathologies osseuses."
+			]
 		}
 
 	];
@@ -366,13 +311,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> Why is there division over urban growth? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> What criteria might both sides agree on? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> Quelles structures du crâne ou de la colonne vertébrale peuvent être étudiées par radiographie ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Pourquoi la radiographie peut-elle être limitée pour l’étude du cerveau ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées à la radiographie.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {

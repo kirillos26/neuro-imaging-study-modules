@@ -2,71 +2,81 @@
 
 	const readingPassages = {
 		r1: {
-			title: "Understanding Fad Diets",
+			title: "Pathologies cérébrales et imagerie médicale",
 			paragraphs: [
 
-				"[1] Fad diets are eating patterns that promise rapid weight loss or dramatic health benefits but often lack strong scientific evidence.",
+				"[1] L’imagerie médicale joue un rôle essentiel dans le diagnostic et la prise en charge des pathologies cérébrales. Elle permet de visualiser les structures du cerveau et d’identifier les anomalies responsables des symptômes neurologiques.",
 
-				"[2] Many fad diets eliminate certain food groups or emphasize one type of food. Examples include very low-carbohydrate diets, extremely low-fat diets, or diets focused on specific food combinations.",
+				"[2] Parmi les pathologies les plus fréquentes explorées en imagerie cérébrale figurent les accidents vasculaires cérébraux, les hématomes intracérébraux et les tumeurs du cerveau.",
 
-				"[3] These diets often become popular because they promise quick results. However, many of these claims are not supported by long-term research.",
+				"[3] L’accident vasculaire cérébral, appelé AVC, correspond à une interruption ou à une rupture de la circulation sanguine dans une partie du cerveau.",
 
-				"[4] Some fad diets can lead to short-term weight loss because they reduce calorie intake. However, weight loss may not be sustainable over time.",
+				"[4] Il existe deux principaux types d’AVC : l’AVC ischémique, dû à l’obstruction d’un vaisseau sanguin, et l’AVC hémorragique, dû à la rupture d’un vaisseau.",
 
-				"[5] Restrictive diets may also lead to nutrient deficiencies if important food groups are eliminated.",
+				"[5] L’imagerie joue un rôle majeur dans le diagnostic précoce de l’AVC. Le scanner cérébral est souvent l’examen réalisé en première intention en urgence.",
 
-				"[6] Nutrition experts recommend balanced diets that include a variety of foods such as fruits, vegetables, whole grains, lean proteins, and healthy fats.",
+				"[6] L’IRM cérébrale permet également d’identifier les lésions cérébrales avec une grande précision et peut détecter certaines anomalies plus précocement que le scanner.",
 
-				"[7] Scientific research shows that long-term health depends on sustainable lifestyle habits rather than extreme diet patterns.",
+				"[7] Les hématomes intracérébraux correspondent à une accumulation de sang dans le cerveau. Ils peuvent être causés par un traumatisme ou par une rupture vasculaire.",
 
-				"[8] When evaluating a diet, it is important to examine scientific evidence, nutritional balance, and potential health risks.",
+				"[8] Les tumeurs cérébrales sont des masses anormales se développant dans le cerveau. Parmi elles, on retrouve les méningiomes, les adénomes hypophysaires et les métastases cérébrales.",
 
-				"[9] Diets that promote rapid weight loss, require expensive supplements, or eliminate entire food groups should be carefully evaluated.",
+				"[9] Certaines anomalies cérébrales peuvent être d’origine congénitale. Ces malformations sont souvent détectées grâce aux techniques d’imagerie médicale.",
 
-				"[10] Understanding how to critically analyze diet claims helps individuals make informed decisions about nutrition and health."
+				"[10] Grâce aux différentes techniques d’imagerie comme le scanner, l’IRM et l’angiographie, les médecins peuvent poser un diagnostic précis et orienter le traitement des pathologies cérébrales."
 			]
 		}
 	};
 
-	const vocabList = [{
-			term: "fad diet",
-			definition: "a diet that promises quick results but lacks scientific support"
+	const vocabList = [
+
+		{
+			term: "pathologie cérébrale",
+			definition: "maladie affectant le cerveau"
 		},
 		{
-			term: "nutrient deficiency",
-			definition: "a lack of essential vitamins or minerals in the body"
+			term: "AVC",
+			definition: "accident vasculaire cérébral provoqué par un trouble de la circulation sanguine"
 		},
 		{
-			term: "balanced diet",
-			definition: "a diet that includes a variety of foods and nutrients"
+			term: "AVC ischémique",
+			definition: "AVC causé par l’obstruction d’un vaisseau sanguin"
 		},
 		{
-			term: "restriction",
-			definition: "limiting or eliminating certain foods from the diet"
+			term: "AVC hémorragique",
+			definition: "AVC causé par la rupture d’un vaisseau sanguin"
 		},
 		{
-			term: "scientific evidence",
-			definition: "information supported by scientific research and studies"
+			term: "hématome intracérébral",
+			definition: "accumulation de sang dans le cerveau"
 		},
 		{
-			term: "sustainable",
-			definition: "able to be maintained long-term without harm"
+			term: "tumeur cérébrale",
+			definition: "masse anormale se développant dans le cerveau"
 		},
 		{
-			term: "calorie",
-			definition: "a unit that measures the energy provided by food"
+			term: "méningiome",
+			definition: "tumeur généralement bénigne développée à partir des méninges"
 		},
 		{
-			term: "nutrition",
-			definition: "the process of obtaining nutrients from food"
+			term: "adénome hypophysaire",
+			definition: "tumeur de l’hypophyse"
 		},
 		{
-			term: "health risk",
-			definition: "a factor that increases the chance of disease"
+			term: "métastase cérébrale",
+			definition: "tumeur secondaire provenant d’un cancer situé ailleurs dans le corps"
 		},
 		{
-			term: "diet claim",
-			definition: "a statement about the benefits or effects of a diet"
+			term: "malformation congénitale",
+			definition: "anomalie présente dès la naissance"
+		},
+		{
+			term: "diagnostic",
+			definition: "identification d’une maladie"
+		},
+		{
+			term: "imagerie cérébrale",
+			definition: "ensemble des techniques permettant d’explorer le cerveau"
 		}
 	];
 
@@ -75,7 +85,7 @@
 		{
 			type: "preview",
 			readingId: "r1",
-			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			label: "A. Avant la lecture, écrivez deux questions auxquelles le texte pourrait répondre.",
 			numberOfFields: 2,
 			rows: 2
 		},
@@ -84,7 +94,7 @@
 			type: "vocabMatch",
 			readingId: "r1",
 			items: (() => {
-				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j','k','l'];
 				const shuffled = [...letters];
 
 				for (let i = shuffled.length - 1; i > 0; i--) {
@@ -100,106 +110,65 @@
 
 			})()
 		},
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "1. What is a fad diet?",
-			options: [
-				"A scientifically proven long-term eating pattern",
-				"A diet that promises quick results without strong evidence",
-				"A diet recommended by doctors",
-				"A diet based on balanced nutrition"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "2. Why do fad diets often cause short-term weight loss?",
-			options: [
-				"They increase vitamin intake",
-				"They reduce calorie intake",
-				"They increase muscle mass",
-				"They increase fiber intake"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "3. What is a major risk of restrictive diets?",
-			options: [
-				"Increased muscle growth",
-				"Nutrient deficiencies",
-				"Improved digestion",
-				"Increased energy levels"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "4. What should be examined when evaluating a diet?",
-			options: [
-				"Only weight loss speed",
-				"Scientific evidence and nutritional balance",
-				"Advertising claims",
-				"Social media popularity"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "truefalse",
-			readingId: "r1",
-			statements: [
-				"1. Fad diets usually promise rapid weight loss.",
-				"2. Many fad diet claims lack scientific evidence.",
-				"3. Balanced diets include a variety of food groups.",
-				"4. Restrictive diets can lead to nutrient deficiencies.",
-				"5. Sustainable lifestyle habits are important for long-term health."
-			],
-			answers: [true, true, true, true, true]
-		},
-
-		{
-			type: "shortAnswer",
-			readingId: "r1",
-			questions: [
-				"1. What is a fad diet?",
-				"2. Why are fad diets often popular?",
-				"3. What is one health risk of restrictive diets?",
-				"4. Why is a balanced diet recommended?",
-				"5. What factors should be considered when evaluating diets?"
-			],
-
-			sampleAnswers: [
-				"A diet that promises quick results but lacks scientific evidence.",
-				"They promise rapid weight loss or dramatic health benefits.",
-				"Nutrient deficiencies due to restricted food groups.",
-				"A balanced diet provides all necessary nutrients.",
-				"Scientific evidence, nutritional balance, and health risks."
-			]
-		},
 		
 		{
+			type: "mcq",
+			question: "1. Que signifie l’abréviation AVC ?",
+			options: [
+				"Analyse vasculaire cérébrale",
+				"Accident vasculaire cérébral",
+				"Anomalie veineuse cérébrale",
+				"Analyse volumétrique cérébrale"
+			],
+			correctIndex: 1
+		},
+
+		{
+			type: "mcq",
+			question: "2. Quel examen est souvent réalisé en première intention pour un AVC ?",
+			options: [
+				"Scanner cérébral",
+				"Échographie abdominale",
+				"Radiographie pulmonaire",
+				"IRM cardiaque"
+			],
+			correctIndex: 0
+		},
+
+		{
+			type: "mcq",
+			question: "3. Quelle pathologie correspond à une accumulation de sang dans le cerveau ?",
+			options: [
+				"Méningiome",
+				"Hématome intracérébral",
+				"Métastase",
+				"Kyste"
+			],
+			correctIndex: 1
+		}, {
+			type: "truefalse",
+			statements: [
+				"1. L’AVC peut être ischémique ou hémorragique.",
+				"2. L’imagerie médicale permet de diagnostiquer les pathologies cérébrales.",
+				"3. Les métastases cérébrales sont des tumeurs primaires du cerveau.",
+				"4. Les malformations congénitales sont présentes dès la naissance."
+			],
+			answers: [true, true, false, true]
+		}, {
 			type: "bankFill",
 
-			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
+			wordBank: vocabList.map(v => v.term).sort(() => Math.random() - 0.5),
 
 			items: [
-				"Une __________ correspond à une maladie affectant le cerveau.",
+				"Une __________ correspond à une maladie du cerveau.",
 				"L’__________ correspond à un trouble de la circulation cérébrale.",
 				"Un __________ est causé par l’obstruction d’un vaisseau.",
 				"Un __________ est causé par la rupture d’un vaisseau.",
-				"Un __________ correspond à une accumulation de sang dans le cerveau.",
+				"Un __________ correspond à une accumulation de sang.",
 				"Une __________ correspond à une masse anormale dans le cerveau.",
 				"Un __________ est une tumeur développée à partir des méninges.",
 				"Un __________ est une tumeur de l’hypophyse.",
-				"Une __________ est une tumeur secondaire provenant d’un autre cancer.",
+				"Une __________ est une tumeur secondaire.",
 				"Une __________ est une anomalie présente dès la naissance."
 			],
 
@@ -215,13 +184,19 @@
 				"métastase cérébrale",
 				"malformation congénitale"
 			]
-		},
+		}, {
+			type: "shortAnswer",
+			questions: [
+				"1. Qu’est-ce qu’un AVC ?",
+				"2. Citez deux types de tumeurs cérébrales.",
+				"3. Quel est le rôle de l’imagerie médicale dans les pathologies cérébrales ?"
+			],
 
-		{
-			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining why fad diets are often not recommended by nutrition experts.",
-			rows: 7,
-			sampleAnswer: "Fad diets are often not recommended because they promise rapid weight loss without strong scientific evidence. Many fad diets eliminate important food groups and can lead to nutrient deficiencies. Although they may cause short-term weight loss, the results are often not sustainable. Nutrition experts recommend balanced diets that include a variety of foods and support long-term health."
+			sampleAnswers: [
+				"Un accident vasculaire cérébral provoqué par un trouble de la circulation sanguine dans le cerveau.",
+				"Méningiome, adénome hypophysaire, métastase cérébrale.",
+				"Elle permet de visualiser les lésions, poser un diagnostic et orienter le traitement."
+			]
 		}
 
 	];
@@ -367,13 +342,13 @@
         let html = `<h3>📋 ANSWER KEY</h3>`;
 
         exercises.forEach((ex, idx) => {
-            if (ex.type === 'preview') {
-                html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> What is the unprecedented transformation mentioned? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> How do campaigns distort facts? (example)</div>`;
-                html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
-                html += `</div>`;
-            }
+			if (ex.type === 'preview') {
+				html += `<div class="key-section"><h4>🔹 A. Questions de prélecture</h4>`;
+				html += `<div class="key-item"><strong>1.</strong> Quelles maladies du cerveau peuvent être diagnostiquées grâce à l’imagerie médicale ?</div>`;
+				html += `<div class="key-item"><strong>2.</strong> Comment l’imagerie peut-elle aider les médecins à choisir un traitement pour une pathologie cérébrale ?</div>`;
+				html += `<p class="key-note">(Questions ouvertes – les réponses peuvent varier mais doivent être liées au diagnostic des pathologies cérébrales.)</p>`;
+				html += `</div>`;
+			}
             else if (ex.type === 'vocabMatch') {
                 html += `<div class="key-section"><h4>🔸 B. Vocabulary match</h4><table>`;
                 ex.items.forEach((item, i) => {
