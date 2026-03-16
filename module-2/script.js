@@ -4,71 +4,71 @@
     // ------------------------------------------------------------
 	const readingPassages = {
 		r1: {
-			title: "Diabetes: Blood Glucose and Insulin",
+			title: "Cholesterol and Cardiovascular Disease",
 			paragraphs: [
 
-				"[1] Diabetes mellitus is a disease characterized by high levels of glucose in the bloodstream. Glucose is a type of sugar that provides energy for the body’s cells.",
+				"[1] Cholesterol is a waxy substance found in the blood and in body cells. It plays an important role in the production of hormones, vitamin D, and substances that help digest food.",
 
-				"[2] When carbohydrates are eaten, they are broken down into glucose during digestion. This glucose enters the bloodstream and must be transported into body cells to be used for energy.",
+				"[2] The body produces most of the cholesterol it needs in the liver. However, cholesterol is also obtained from certain foods, particularly animal products.",
 
-				"[3] The hormone insulin helps move glucose from the blood into body cells. Insulin is produced by specialized cells in the pancreas.",
+				"[3] Cholesterol travels through the bloodstream in particles called lipoproteins. Two major types are low-density lipoprotein (LDL) and high-density lipoprotein (HDL).",
 
-				"[4] In healthy individuals, insulin allows glucose to enter cells and keeps blood glucose levels within a normal range.",
+				"[4] LDL cholesterol is often called 'bad cholesterol' because high levels can lead to the buildup of plaque inside arteries.",
 
-				"[5] Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas. As a result, the body produces little or no insulin.",
+				"[5] Plaque buildup narrows the arteries and reduces blood flow. This condition is known as atherosclerosis.",
 
-				"[6] People with type 1 diabetes must take insulin injections or use insulin pumps to regulate blood glucose levels.",
+				"[6] HDL cholesterol is known as 'good cholesterol' because it helps remove excess cholesterol from the bloodstream.",
 
-				"[7] Type 2 diabetes is the most common form of diabetes. In this condition, the body either does not produce enough insulin or the cells become resistant to insulin.",
+				"[7] Diet can influence cholesterol levels. Diets high in saturated fats and trans fats can increase LDL cholesterol.",
 
-				"[8] Risk factors for type 2 diabetes include obesity, physical inactivity, poor diet, and genetic predisposition.",
+				"[8] Regular physical activity, healthy eating, and maintaining a healthy weight can improve cholesterol levels.",
 
-				"[9] If diabetes is not properly managed, it can lead to complications such as heart disease, kidney damage, nerve damage, and vision problems.",
+				"[9] High cholesterol is a major risk factor for cardiovascular diseases such as heart attacks and strokes.",
 
-				"[10] Healthy eating, regular physical activity, and maintaining a healthy weight can help reduce the risk of developing type 2 diabetes."
+				"[10] Understanding cholesterol and its role in the body helps individuals make better dietary and lifestyle choices."
 			]
 		}
 	};
 
 	const vocabList = [{
-			term: "diabetes",
-			definition: "a disease characterized by high blood glucose levels"
+			term: "cholesterol",
+			definition: "a waxy substance found in blood and body cells"
 		},
 		{
-			term: "glucose",
-			definition: "a sugar in the blood used by cells for energy"
+			term: "lipoprotein",
+			definition: "a particle that transports cholesterol through the bloodstream"
 		},
 		{
-			term: "insulin",
-			definition: "a hormone that helps glucose enter body cells"
+			term: "LDL",
+			definition: "low-density lipoprotein often called bad cholesterol"
 		},
 		{
-			term: "pancreas",
-			definition: "an organ that produces insulin"
+			term: "HDL",
+			definition: "high-density lipoprotein known as good cholesterol"
 		},
 		{
-			term: "insulin resistance",
-			definition: "when body cells do not respond properly to insulin"
+			term: "artery",
+			definition: "a blood vessel that carries blood away from the heart"
 		},
 		{
-			term: "type 1 diabetes",
-			definition: "a condition where the body produces little or no insulin"
+			term: "plaque",
+			definition: "a buildup of fat and cholesterol inside artery walls"
 		},
 		{
-			term: "type 2 diabetes",
-			definition: "a condition where the body becomes resistant to insulin"
+			term: "atherosclerosis",
+			definition: "narrowing of arteries caused by plaque buildup"
 		},
 		{
-			term: "blood glucose",
-			definition: "the amount of sugar circulating in the bloodstream"
+			term: "cardiovascular disease",
+			definition: "diseases affecting the heart and blood vessels"
 		},
 		{
-			term: "hormone",
-			definition: "a chemical messenger produced by glands in the body"
+			term: "saturated fat",
+			definition: "a type of fat that can increase LDL cholesterol levels"
 		},
 		{
 			term: "risk factor",
-			definition: "a condition or behavior that increases disease risk"
+			definition: "a condition that increases the chance of disease"
 		}
 	];
 
@@ -106,12 +106,12 @@
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "1. What is the main function of insulin?",
+			question: "1. What is the main role of cholesterol in the body?",
 			options: [
-				"Break down carbohydrates",
-				"Transport glucose into body cells",
-				"Produce glucose in the liver",
-				"Destroy bacteria"
+				"Producing energy",
+				"Producing hormones and aiding digestion",
+				"Building muscle",
+				"Controlling blood pressure"
 			],
 			correctIndex: 1
 		},
@@ -119,12 +119,25 @@
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "2. Which organ produces insulin?",
+			question: "2. Which type of cholesterol is considered 'bad cholesterol'?",
 			options: [
-				"Liver",
-				"Kidney",
-				"Pancreas",
-				"Heart"
+				"HDL",
+				"LDL",
+				"Triglycerides",
+				"Glucose"
+			],
+			correctIndex: 1
+		},
+
+		{
+			type: "mcq",
+			readingId: "r1",
+			question: "3. What does HDL cholesterol do?",
+			options: [
+				"Increases plaque in arteries",
+				"Produces insulin",
+				"Removes excess cholesterol from the bloodstream",
+				"Creates blood glucose"
 			],
 			correctIndex: 2
 		},
@@ -132,25 +145,12 @@
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "3. What happens in type 1 diabetes?",
+			question: "4. What is atherosclerosis?",
 			options: [
-				"The body produces too much insulin",
-				"The immune system destroys insulin-producing cells",
-				"The liver stops producing glucose",
-				"The pancreas produces extra glucose"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "4. Which condition describes insulin resistance?",
-			options: [
-				"Type 1 diabetes",
-				"Type 2 diabetes",
-				"Gestational diabetes",
-				"Hypoglycemia"
+				"Low blood sugar",
+				"Narrowing of arteries caused by plaque buildup",
+				"High insulin levels",
+				"Muscle inflammation"
 			],
 			correctIndex: 1
 		},
@@ -159,71 +159,72 @@
 			type: "truefalse",
 			readingId: "r1",
 			statements: [
-				"1. Glucose provides energy for body cells.",
-				"2. Insulin helps move glucose into cells.",
-				"3. Type 1 diabetes occurs when the immune system destroys insulin-producing cells.",
-				"4. Type 2 diabetes is the least common type.",
-				"5. Healthy lifestyle habits can reduce diabetes risk."
+				"1. Cholesterol is produced by the liver.",
+				"2. LDL cholesterol helps remove cholesterol from the bloodstream.",
+				"3. Plaque buildup can narrow arteries.",
+				"4. HDL cholesterol is considered protective.",
+				"5. High cholesterol increases heart disease risk."
 			],
-			answers: [true, true, true, false, true]
+			answers: [true, false, true, true, true]
 		},
 
 		{
 			type: "shortAnswer",
 			readingId: "r1",
 			questions: [
-				"1. What is diabetes?",
-				"2. What role does insulin play in the body?",
-				"3. What causes type 1 diabetes?",
-				"4. What is insulin resistance?",
-				"5. Name two lifestyle factors that increase diabetes risk."
+				"1. What is cholesterol?",
+				"2. What is the difference between LDL and HDL?",
+				"3. What causes atherosclerosis?",
+				"4. How can lifestyle influence cholesterol levels?",
+				"5. Why is high cholesterol dangerous?"
 			],
 
 			sampleAnswers: [
-				"A disease characterized by high blood glucose levels.",
-				"Insulin helps glucose move from the bloodstream into body cells.",
-				"The immune system destroys insulin-producing cells in the pancreas.",
-				"When body cells do not respond properly to insulin.",
-				"Poor diet, obesity, and physical inactivity."
+				"A waxy substance found in blood and body cells.",
+				"LDL contributes to plaque buildup while HDL removes excess cholesterol.",
+				"Plaque buildup inside artery walls.",
+				"Healthy diet, exercise, and weight control can improve cholesterol levels.",
+				"It increases the risk of cardiovascular diseases."
 			]
 		},
 		
 		{
 			type: "bankFill",
-			wordBank: vocabList.map(v => v.term),
+
+			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
 
 			items: [
-				"1. __________ is a disease characterized by high blood sugar levels.",
-				"2. __________ is the sugar that circulates in the bloodstream.",
-				"3. The hormone __________ helps glucose enter body cells.",
-				"4. __________ produces insulin in the body.",
-				"5. __________ occurs when cells do not respond properly to insulin.",
-				"6. In __________ the body produces little or no insulin.",
-				"7. __________ is the most common type of diabetes.",
-				"8. __________ is the amount of sugar circulating in the blood.",
-				"9. A __________ is a chemical messenger produced by glands.",
-				"10. Obesity is a __________ for type 2 diabetes."
+				"La __________ est une technique d’imagerie utilisant les rayons X.",
+				"Les __________ sont utilisés pour produire l’image radiologique.",
+				"Une __________ correspond à la position utilisée pour réaliser une radiographie.",
+				"L’__________ est utilisée pour étudier les sinus maxillaires.",
+				"Une __________ correspond à une cassure d’un os.",
+				"Le __________ correspond à la colonne vertébrale.",
+				"Une __________ correspond à une maladie affectant les os.",
+				"L’__________ correspond à une accumulation de liquide dans le cerveau.",
+				"Les __________ sont des cavités aériennes situées dans les os de la face.",
+				"Une __________ correspond à la propagation d’une tumeur vers d’autres organes."
 			],
 
 			correctWords: [
-				"diabetes",
-				"glucose",
-				"insulin",
-				"pancreas",
-				"insulin resistance",
-				"type 1 diabetes",
-				"type 2 diabetes",
-				"blood glucose",
-				"hormone",
-				"risk factor"
+				"radiographie",
+				"rayons X",
+				"incidence radiographique",
+				"incidence de Blondeau",
+				"fracture",
+				"rachis",
+				"pathologie osseuse",
+				"hydrocéphalie",
+				"sinus",
+				"métastase"
 			]
 		},
 
 		{
 			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining the difference between type 1 and type 2 diabetes.",
+			prompt: "Write a short paragraph explaining why HDL cholesterol is considered beneficial for heart health.",
 			rows: 7,
-			sampleAnswer: "Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas, preventing the body from producing insulin. People with type 1 diabetes must take insulin to regulate blood glucose levels. Type 2 diabetes occurs when the body becomes resistant to insulin or does not produce enough insulin. Lifestyle factors such as diet and physical activity often influence type 2 diabetes risk."
+			sampleAnswer: "HDL cholesterol is often called good cholesterol because it helps remove excess cholesterol from the bloodstream. By transporting cholesterol back to the liver, HDL helps prevent plaque buildup in arteries. This process reduces the risk of atherosclerosis and cardiovascular disease. Maintaining healthy HDL levels through exercise and diet can improve heart health."
 		}
 
 	];
@@ -367,8 +368,8 @@
         exercises.forEach((ex, idx) => {
             if (ex.type === 'preview') {
                 html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> How has the way people form bonds changed? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> What is one controversy mentioned? (example)</div>`;
+                html += `<div class="key-item"><strong>1.</strong> Why is there division over urban growth? (example)</div>`;
+                html += `<div class="key-item"><strong>2.</strong> What criteria might both sides agree on? (example)</div>`;
                 html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
                 html += `</div>`;
             }

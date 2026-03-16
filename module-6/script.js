@@ -2,210 +2,246 @@
     // ------------------------------------------------------------
     //  D A T A   S T O R A G E   –   modify only this section
     // ------------------------------------------------------------
-    const readingPassages = {
-    r1: {
-        title: "Carbohydrates: Types, Structure, and Role in the Body",
-        paragraphs: [
+	const readingPassages = {
+		r1: {
+			title: "Cholesterol and Cardiovascular Disease",
+			paragraphs: [
 
-			"[1] Carbohydrates are one of the three main macronutrients required by the human body. They are the body's primary source of energy and are found in foods such as grains, fruits, vegetables, and dairy products. During digestion, carbohydrates are broken down into glucose, which is used by cells to produce energy.",
+				"[1] Cholesterol is a waxy substance found in the blood and in body cells. It plays an important role in the production of hormones, vitamin D, and substances that help digest food.",
 
-			"[2] Carbohydrates can be divided into two main groups: simple carbohydrates and complex carbohydrates. Simple carbohydrates are sugars composed of one or two sugar units. Complex carbohydrates contain many sugar units linked together.",
+				"[2] The body produces most of the cholesterol it needs in the liver. However, cholesterol is also obtained from certain foods, particularly animal products.",
 
-			"[3] Monosaccharides are the simplest form of carbohydrates and consist of only one sugar unit. The most common monosaccharides are glucose, fructose, and galactose. Glucose is especially important because it circulates in the bloodstream and provides energy to body cells.",
+				"[3] Cholesterol travels through the bloodstream in particles called lipoproteins. Two major types are low-density lipoprotein (LDL) and high-density lipoprotein (HDL).",
 
-			"[4] Disaccharides are composed of two monosaccharides joined together. Examples include sucrose (glucose + fructose), lactose (glucose + galactose), and maltose (glucose + glucose). These sugars must be broken down during digestion before the body can use them.",
+				"[4] LDL cholesterol is often called 'bad cholesterol' because high levels can lead to the buildup of plaque inside arteries.",
 
-			"[5] Complex carbohydrates are known as polysaccharides. These molecules consist of long chains of glucose units. Important examples include starch, glycogen, and fiber.",
+				"[5] Plaque buildup narrows the arteries and reduces blood flow. This condition is known as atherosclerosis.",
 
-			"[6] Starch is the storage form of carbohydrate in plants and is found in foods such as potatoes, rice, and bread. Glycogen is the storage form of carbohydrate in animals and is stored in the liver and muscles.",
+				"[6] HDL cholesterol is known as 'good cholesterol' because it helps remove excess cholesterol from the bloodstream.",
 
-			"[7] Dietary fiber is also a polysaccharide but differs from starch because humans lack the enzymes necessary to digest it. Instead of being absorbed, fiber passes through the digestive system and helps maintain digestive health.",
+				"[7] Diet can influence cholesterol levels. Diets high in saturated fats and trans fats can increase LDL cholesterol.",
 
-			"[8] Fiber plays several important roles in the body. It helps regulate bowel movements, supports healthy gut bacteria, and may reduce the risk of chronic diseases such as heart disease and type 2 diabetes.",
+				"[8] Regular physical activity, healthy eating, and maintaining a healthy weight can improve cholesterol levels.",
 
-			"[9] Choosing whole-food carbohydrate sources such as fruits, vegetables, and whole grains provides fiber, vitamins, and minerals. Highly processed carbohydrates, however, often contain fewer nutrients.",
+				"[9] High cholesterol is a major risk factor for cardiovascular diseases such as heart attacks and strokes.",
 
-			"[10] Understanding the structure and function of carbohydrates helps individuals make informed dietary choices and maintain balanced nutrition."
-					]
+				"[10] Understanding cholesterol and its role in the body helps individuals make better dietary and lifestyle choices."
+			]
 		}
 	};
 
-    const vocabList = [
-		{ term: "carbohydrate", definition: "a macronutrient that provides energy to the body" },
-		{ term: "glucose", definition: "a simple sugar used by the body for energy" },
-		{ term: "monosaccharide", definition: "a carbohydrate made of one sugar unit" },
-		{ term: "disaccharide", definition: "a carbohydrate composed of two sugar units" },
-		{ term: "polysaccharide", definition: "a carbohydrate consisting of many sugar units" },
-		{ term: "starch", definition: "the storage form of carbohydrates in plants" },
-		{ term: "glycogen", definition: "the storage form of carbohydrates in animals" },
-		{ term: "fiber", definition: "a carbohydrate that cannot be digested by human enzymes" },
-		{ term: "digestion", definition: "the process of breaking food into smaller molecules" },
-		{ term: "enzyme", definition: "a biological molecule that speeds up chemical reactions" },
-		{ term: "nutrient", definition: "a substance that provides nourishment essential for growth and health" },
-		{ term: "macronutrient", definition: "a nutrient required in large amounts such as carbohydrates, fats, or proteins" }
+	const vocabList = [{
+			term: "cholesterol",
+			definition: "a waxy substance found in blood and body cells"
+		},
+		{
+			term: "lipoprotein",
+			definition: "a particle that transports cholesterol through the bloodstream"
+		},
+		{
+			term: "LDL",
+			definition: "low-density lipoprotein often called bad cholesterol"
+		},
+		{
+			term: "HDL",
+			definition: "high-density lipoprotein known as good cholesterol"
+		},
+		{
+			term: "artery",
+			definition: "a blood vessel that carries blood away from the heart"
+		},
+		{
+			term: "plaque",
+			definition: "a buildup of fat and cholesterol inside artery walls"
+		},
+		{
+			term: "atherosclerosis",
+			definition: "narrowing of arteries caused by plaque buildup"
+		},
+		{
+			term: "cardiovascular disease",
+			definition: "diseases affecting the heart and blood vessels"
+		},
+		{
+			term: "saturated fat",
+			definition: "a type of fat that can increase LDL cholesterol levels"
+		},
+		{
+			term: "risk factor",
+			definition: "a condition that increases the chance of disease"
+		}
 	];
 
-    const exercises = [
-        // --- PREVIEW (2 questions) ---
-        {
-            type: "preview",
-            readingId: "r1",
-            label: "A. Preview – write TWO questions you expect the article to answer.",
-            numberOfFields: 2,
-            rows: 2
-        },
+	const exercises = [
 
-        // --- VOCABULARY MATCH (12 items) – shuffled to avoid a,b,c order ---
-        {
-            type: "vocabMatch",
-            readingId: "r1",
-            items: (() => {
-                // Create array of letters a-l
-                const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l'];
-                // Shuffle the letters
-                const shuffled = [...letters];
-                for (let i = shuffled.length - 1; i > 0; i--) {
-                    const j = Math.floor(Math.random() * (i + 1));
-                    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-                }
-                // Assign shuffled letters to vocab items
-                return vocabList.map((v, index) => ({
-                    term: v.term,
-                    definition: v.definition,
-                    correct: shuffled[index]
-                }));
-            })()
-        },
+		{
+			type: "preview",
+			readingId: "r1",
+			label: "A. Preview – Write TWO questions you expect the reading to answer.",
+			numberOfFields: 2,
+			rows: 2
+		},
+		
+		{
+			type: "vocabMatch",
+			readingId: "r1",
+			items: (() => {
+				const letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+				const shuffled = [...letters];
 
-        // --- MULTIPLE CHOICE (4 questions) ---
-        {
-			type:"mcq",
-			question:"1. What is the primary role of carbohydrates in the body?",
-			options:[
-			"Building muscle",
-			"Providing energy",
-			"Regulating hormones",
-			"Producing vitamins"
-			],
-			correctIndex:1
-			},
+				for (let i = shuffled.length - 1; i > 0; i--) {
+					const j = Math.floor(Math.random() * (i + 1));
+					[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+				}
 
-			{
-			type:"mcq",
-			question:"2. Which of the following is a monosaccharide?",
-			options:[
-			"Sucrose",
-			"Glucose",
-			"Maltose",
-			"Starch"
-			],
-			correctIndex:1
-			},
+				return vocabList.map((v, index) => ({
+					term: v.term,
+					definition: v.definition,
+					correct: shuffled[index]
+				}));
 
-			{
-			type:"mcq",
-			question:"3. Which carbohydrate is stored in the human liver and muscles?",
-			options:[
-			"Glycogen",
-			"Starch",
-			"Fiber",
-			"Lactose"
-			],
-			correctIndex:0
-			},
-
-			{
-			type:"mcq",
-			question:"4. Why is fiber beneficial to digestion?",
-			options:[
-			"It increases blood sugar rapidly",
-			"It is completely digested",
-			"It helps move waste through the digestive tract",
-			"It provides protein"
-			],
-			correctIndex:2
+			})()
 		},
 
-        // --- TRUE/FALSE (10 statements) ---
-        {
-			type:"truefalse",
-			statements:[
-			"1. Monosaccharides contain only one sugar unit.",
-			"2. Glycogen is the storage carbohydrate in animals.",
-			"3. Fiber can be fully digested by humans.",
-			"4. Starch is commonly found in plant foods.",
-			"5. Carbohydrates provide energy for body cells."
+		{
+			type: "mcq",
+			readingId: "r1",
+			question: "1. What is the main role of cholesterol in the body?",
+			options: [
+				"Producing energy",
+				"Producing hormones and aiding digestion",
+				"Building muscle",
+				"Controlling blood pressure"
 			],
-			answers:[true,true,false,true,true]
+			correctIndex: 1
 		},
 
-        // --- SHORT ANSWER (5 questions) ---
-        {
-			type:"shortAnswer",
-			questions:[
-			"1. What are the three main types of carbohydrates?",
-			"2. Why is glucose important to the body?",
-			"3. What is the difference between starch and glycogen?",
-			"4. Why is fiber considered beneficial for digestive health?",
-			"5. Why are whole-food carbohydrate sources recommended?"
+		{
+			type: "mcq",
+			readingId: "r1",
+			question: "2. Which type of cholesterol is considered 'bad cholesterol'?",
+			options: [
+				"HDL",
+				"LDL",
+				"Triglycerides",
+				"Glucose"
+			],
+			correctIndex: 1
+		},
+
+		{
+			type: "mcq",
+			readingId: "r1",
+			question: "3. What does HDL cholesterol do?",
+			options: [
+				"Increases plaque in arteries",
+				"Produces insulin",
+				"Removes excess cholesterol from the bloodstream",
+				"Creates blood glucose"
+			],
+			correctIndex: 2
+		},
+
+		{
+			type: "mcq",
+			readingId: "r1",
+			question: "4. What is atherosclerosis?",
+			options: [
+				"Low blood sugar",
+				"Narrowing of arteries caused by plaque buildup",
+				"High insulin levels",
+				"Muscle inflammation"
+			],
+			correctIndex: 1
+		},
+
+		{
+			type: "truefalse",
+			readingId: "r1",
+			statements: [
+				"1. Cholesterol is produced by the liver.",
+				"2. LDL cholesterol helps remove cholesterol from the bloodstream.",
+				"3. Plaque buildup can narrow arteries.",
+				"4. HDL cholesterol is considered protective.",
+				"5. High cholesterol increases heart disease risk."
+			],
+			answers: [true, false, true, true, true]
+		},
+
+		{
+			type: "shortAnswer",
+			readingId: "r1",
+			questions: [
+				"1. What is cholesterol?",
+				"2. What is the difference between LDL and HDL?",
+				"3. What causes atherosclerosis?",
+				"4. How can lifestyle influence cholesterol levels?",
+				"5. Why is high cholesterol dangerous?"
 			],
 
-			sampleAnswers:[
-			"Monosaccharides, disaccharides, and polysaccharides.",
-			"Glucose provides energy for body cells and circulates in the bloodstream.",
-			"Starch stores carbohydrates in plants while glycogen stores carbohydrates in animals.",
-			"Fiber cannot be digested and helps move waste through the digestive system.",
-			"They provide fiber, vitamins, minerals, and other nutrients."
+			sampleAnswers: [
+				"A waxy substance found in blood and body cells.",
+				"LDL contributes to plaque buildup while HDL removes excess cholesterol.",
+				"Plaque buildup inside artery walls.",
+				"Healthy diet, exercise, and weight control can improve cholesterol levels.",
+				"It increases the risk of cardiovascular diseases."
+			]
+		},
+		
+		{
+			type: "bankFill",
+
+			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
+
+			items: [
+				"L’__________ permet de visualiser les vaisseaux sanguins.",
+				"La __________ signifie Digital Subtraction Angiography.",
+				"Le __________ est injecté pour améliorer la visibilité des vaisseaux.",
+				"Un __________ est un tube introduit dans un vaisseau sanguin.",
+				"L’__________ est souvent utilisée pour introduire le cathéter.",
+				"Un __________ transporte le sang dans l’organisme.",
+				"Un __________ correspond à une dilatation d’une artère.",
+				"Une __________ correspond à une connexion anormale entre artère et veine.",
+				"L’__________ permet d’étudier les vaisseaux par scanner.",
+				"Le __________ est réalisé à l’intérieur des vaisseaux sanguins."
+			],
+
+			correctWords: [
+				"angiographie",
+				"DSA",
+				"produit de contraste",
+				"cathéter",
+				"artère fémorale",
+				"vaisseau sanguin",
+				"anévrisme",
+				"malformation artério-veineuse",
+				"angio-scanner",
+				"traitement endovasculaire"
 			]
 		},
 
-        // --- VOCABULARY FILL (using the words in new sentences) ---
-        {
-			type:"bankFill",
-			wordBank:vocabList.map(v=>v.term),
-
-			items:[
-			"Carbohydrates are an important __________ that provides energy.",
-			"The simplest carbohydrates are called __________.",
-			"__________ is the main sugar circulating in the bloodstream.",
-			"Plants store carbohydrates in the form of __________.",
-			"Animals store carbohydrates in the form of __________.",
-			"__________ helps maintain digestive health.",
-			"Complex carbohydrates made of many sugars are called __________.",
-			"An __________ helps break down food during digestion.",
-			"Carbohydrates are broken down during __________.",
-			"A __________ provides substances necessary for growth and health."
-			],
-
-			correctWords:[
-			"macronutrient",
-			"monosaccharides",
-			"glucose",
-			"starch",
-			"glycogen",
-			"fiber",
-			"polysaccharides",
-			"enzyme",
-			"digestion",
-			"nutrient"
-			]
+		{
+			type: "paragraphResponse",
+			prompt: "Write a short paragraph explaining why HDL cholesterol is considered beneficial for heart health.",
+			rows: 7,
+			sampleAnswer: "HDL cholesterol is often called good cholesterol because it helps remove excess cholesterol from the bloodstream. By transporting cholesterol back to the liver, HDL helps prevent plaque buildup in arteries. This process reduces the risk of atherosclerosis and cardiovascular disease. Maintaining healthy HDL levels through exercise and diet can improve heart health."
 		}
-    ];
+
+	];
 
     // ------------------------------------------------------------
-    //  R E N D E R   (data driven)
+    //  R E N D E R   (data driven) – unchanged from template
     // ------------------------------------------------------------
     const container = document.getElementById('dynamicExercises');
     const answerDiv = document.getElementById('answerKeyDisplay');
 
-    // Use the enhanced answer key styles
     answerDiv.classList.remove('answer-panel');
     answerDiv.classList.add('answer-key-panel');
 
     function renderAll() {
-        container.innerHTML = ''; // start fresh
+        container.innerHTML = '';
 
-        // Add the only reading passage
+        // Add reading passage
         const readingDiv = document.createElement('div');
         readingDiv.className = 'reading-box';
         readingDiv.innerHTML = `<h3> ${readingPassages.r1.title}</h3>${readingPassages.r1.paragraphs.map(p => `<p>${p}</p>`).join('')}`;
@@ -232,11 +268,9 @@
             else if (ex.type === 'vocabMatch') {
                 card.innerHTML = `<div class="ex-header"><span class="ex-tag">VOCAB MATCH</span><span class="ex-title">B. Match each word to the correct definition (write the letter a‑l)</span></div>`;
                 
-                // Build definition map from items
                 const defMap = {};
                 ex.items.forEach(item => { defMap[item.correct] = item.definition; });
                 
-                // Display definitions in alphabetical order by letter
                 const letters = Object.keys(defMap).sort();
                 const defPanel = document.createElement('div');
                 defPanel.className = 'definitions-panel';
@@ -248,7 +282,6 @@
                 });
                 card.appendChild(defPanel);
 
-                // Table for terms
                 const table = document.createElement('table');
                 table.className = 'matching';
                 let tbody = '';
@@ -300,7 +333,7 @@
                     card.appendChild(div);
                 });
             }
-            // BANK FILL (vocabulary in context)
+            // BANK FILL
             else if (ex.type === 'bankFill') {
                 card.innerHTML = `<div class="ex-header"><span class="ex-tag">VOCABULARY IN CONTEXT</span></div><div class="word-bank">📦 ${ex.wordBank.join(' · ')}</div>`;
                 ex.items.forEach((sent, sIdx) => {
@@ -335,8 +368,8 @@
         exercises.forEach((ex, idx) => {
             if (ex.type === 'preview') {
                 html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> What is the unprecedented transformation mentioned? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> How do campaigns distort facts? (example)</div>`;
+                html += `<div class="key-item"><strong>1.</strong> Why is there division over urban growth? (example)</div>`;
+                html += `<div class="key-item"><strong>2.</strong> What criteria might both sides agree on? (example)</div>`;
                 html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
                 html += `</div>`;
             }

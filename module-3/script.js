@@ -1,76 +1,78 @@
 (function() {
+    // ------------------------------------------------------------
+    //  D A T A   S T O R A G E   –   modify only this section
+    // ------------------------------------------------------------
+	const readingPassages = {
+		r1: {
+			title: "Diabetes: Blood Glucose and Insulin",
+			paragraphs: [
 
-    const readingPassages = {
-        r1: {
-            title: "Glycemic Index and Glycemic Load",
-            paragraphs: [
+				"[1] Diabetes mellitus is a disease characterized by high levels of glucose in the bloodstream. Glucose is a type of sugar that provides energy for the body’s cells.",
 
-                "[1] Carbohydrates affect blood glucose levels differently depending on their chemical structure and how quickly they are digested. Scientists developed the Glycemic Index (GI) to measure how quickly a food raises blood sugar after it is eaten.",
+				"[2] When carbohydrates are eaten, they are broken down into glucose during digestion. This glucose enters the bloodstream and must be transported into body cells to be used for energy.",
 
-                "[2] The glycemic index ranks carbohydrate foods on a scale from 0 to 100. Foods with a high glycemic index cause blood sugar to rise quickly, while foods with a low glycemic index cause a slower, more gradual increase.",
+				"[3] The hormone insulin helps move glucose from the blood into body cells. Insulin is produced by specialized cells in the pancreas.",
 
-                "[3] High glycemic foods include white bread, sugary drinks, and many processed cereals. These foods are digested rapidly and release glucose quickly into the bloodstream.",
+				"[4] In healthy individuals, insulin allows glucose to enter cells and keeps blood glucose levels within a normal range.",
 
-                "[4] Low glycemic foods include whole grains, legumes, vegetables, and many fruits. These foods contain fiber and complex carbohydrates that slow digestion and glucose absorption.",
+				"[5] Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas. As a result, the body produces little or no insulin.",
 
-                "[5] Although the glycemic index is useful, it does not consider how much carbohydrate is actually eaten in a serving of food. For this reason, researchers introduced the concept of Glycemic Load.",
+				"[6] People with type 1 diabetes must take insulin injections or use insulin pumps to regulate blood glucose levels.",
 
-                "[6] Glycemic Load (GL) measures the impact of both the quality and the quantity of carbohydrates in food. It combines the glycemic index with the amount of carbohydrates consumed.",
+				"[7] Type 2 diabetes is the most common form of diabetes. In this condition, the body either does not produce enough insulin or the cells become resistant to insulin.",
 
-                "[7] Glycemic Load is calculated using the following formula: GL = (Glycemic Index × grams of carbohydrate) ÷ 100.",
+				"[8] Risk factors for type 2 diabetes include obesity, physical inactivity, poor diet, and genetic predisposition.",
 
-                "[8] Foods with a high glycemic load can cause large increases in blood glucose levels. Over time, frequent spikes in blood sugar may increase the risk of developing type 2 diabetes.",
+				"[9] If diabetes is not properly managed, it can lead to complications such as heart disease, kidney damage, nerve damage, and vision problems.",
 
-                "[9] Diets that emphasize low glycemic load foods may help improve blood sugar control and support long-term metabolic health.",
+				"[10] Healthy eating, regular physical activity, and maintaining a healthy weight can help reduce the risk of developing type 2 diabetes."
+			]
+		}
+	};
 
-                "[10] Understanding glycemic index and glycemic load helps individuals make informed dietary choices and balance their carbohydrate intake."
-            ]
-        }
-    };
+	const vocabList = [{
+			term: "diabetes",
+			definition: "a disease characterized by high blood glucose levels"
+		},
+		{
+			term: "glucose",
+			definition: "a sugar in the blood used by cells for energy"
+		},
+		{
+			term: "insulin",
+			definition: "a hormone that helps glucose enter body cells"
+		},
+		{
+			term: "pancreas",
+			definition: "an organ that produces insulin"
+		},
+		{
+			term: "insulin resistance",
+			definition: "when body cells do not respond properly to insulin"
+		},
+		{
+			term: "type 1 diabetes",
+			definition: "a condition where the body produces little or no insulin"
+		},
+		{
+			term: "type 2 diabetes",
+			definition: "a condition where the body becomes resistant to insulin"
+		},
+		{
+			term: "blood glucose",
+			definition: "the amount of sugar circulating in the bloodstream"
+		},
+		{
+			term: "hormone",
+			definition: "a chemical messenger produced by glands in the body"
+		},
+		{
+			term: "risk factor",
+			definition: "a condition or behavior that increases disease risk"
+		}
+	];
 
-    const vocabList = [{
-            term: "glycemic index",
-            definition: "a ranking of foods based on how quickly they raise blood glucose"
-        },
-        {
-            term: "glycemic load",
-            definition: "a measure that considers both GI and the amount of carbohydrates eaten"
-        },
-        {
-            term: "blood glucose",
-            definition: "the amount of sugar circulating in the bloodstream"
-        },
-        {
-            term: "digestion",
-            definition: "the process of breaking food into smaller molecules"
-        },
-        {
-            term: "absorption",
-            definition: "the movement of nutrients from the digestive tract into the bloodstream"
-        },
-        {
-            term: "processed food",
-            definition: "food that has been altered from its natural state"
-        },
-        {
-            term: "whole grain",
-            definition: "a grain that contains all parts of the grain kernel"
-        },
-        {
-            term: "fiber",
-            definition: "a carbohydrate that cannot be digested"
-        },
-        {
-            term: "carbohydrate",
-            definition: "a macronutrient that provides energy"
-        },
-        {
-            term: "metabolic health",
-            definition: "the body's ability to regulate blood sugar and energy use"
-        }
-    ];
-
-    const exercises = [
+	const exercises = [
 
 		{
 			type: "preview",
@@ -104,12 +106,12 @@
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "1. What does the Glycemic Index measure?",
+			question: "1. What is the main function of insulin?",
 			options: [
-				"Fat content of foods",
-				"How quickly foods raise blood sugar",
-				"Vitamin content",
-				"Protein digestion"
+				"Break down carbohydrates",
+				"Transport glucose into body cells",
+				"Produce glucose in the liver",
+				"Destroy bacteria"
 			],
 			correctIndex: 1
 		},
@@ -117,115 +119,129 @@
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "2. Which food usually has a high Glycemic Index?",
+			question: "2. Which organ produces insulin?",
 			options: [
-				"Beans",
-				"White bread",
-				"Vegetables",
-				"Lentils"
-			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "3. What does Glycemic Load measure?",
-			options: [
-				"Only the glycemic index",
-				"Only carbohydrate quality",
-				"GI and amount of carbohydrates eaten",
-				"Protein and fat intake"
+				"Liver",
+				"Kidney",
+				"Pancreas",
+				"Heart"
 			],
 			correctIndex: 2
+		},
+
+		{
+			type: "mcq",
+			readingId: "r1",
+			question: "3. What happens in type 1 diabetes?",
+			options: [
+				"The body produces too much insulin",
+				"The immune system destroys insulin-producing cells",
+				"The liver stops producing glucose",
+				"The pancreas produces extra glucose"
+			],
+			correctIndex: 1
+		},
+
+		{
+			type: "mcq",
+			readingId: "r1",
+			question: "4. Which condition describes insulin resistance?",
+			options: [
+				"Type 1 diabetes",
+				"Type 2 diabetes",
+				"Gestational diabetes",
+				"Hypoglycemia"
+			],
+			correctIndex: 1
 		},
 
 		{
 			type: "truefalse",
 			readingId: "r1",
 			statements: [
-				"1. Glycemic Index measures how quickly foods raise blood sugar.",
-				"2. High GI foods digest slowly.",
-				"3. Glycemic Load includes portion size.",
-				"4. Whole grains often have lower GI than processed grains.",
-				"5. Frequent blood sugar spikes may increase diabetes risk."
+				"1. Glucose provides energy for body cells.",
+				"2. Insulin helps move glucose into cells.",
+				"3. Type 1 diabetes occurs when the immune system destroys insulin-producing cells.",
+				"4. Type 2 diabetes is the least common type.",
+				"5. Healthy lifestyle habits can reduce diabetes risk."
 			],
-			answers: [true, false, true, true, true]
+			answers: [true, true, true, false, true]
 		},
 
 		{
 			type: "shortAnswer",
 			readingId: "r1",
 			questions: [
-				"1. What is the Glycemic Index?",
-				"2. What is Glycemic Load?",
-				"3. Why is Glycemic Load more useful than Glycemic Index alone?",
-				"4. Give two examples of low GI foods.",
-				"5. Why can high glycemic diets be unhealthy?"
+				"1. What is diabetes?",
+				"2. What role does insulin play in the body?",
+				"3. What causes type 1 diabetes?",
+				"4. What is insulin resistance?",
+				"5. Name two lifestyle factors that increase diabetes risk."
 			],
 
 			sampleAnswers: [
-				"A ranking that measures how quickly foods raise blood glucose levels.",
-				"A measurement that combines GI and the amount of carbohydrates eaten.",
-				"It considers both carbohydrate quality and portion size.",
-				"Examples include beans, vegetables, and whole grains.",
-				"They may cause repeated blood sugar spikes and increase disease risk."
+				"A disease characterized by high blood glucose levels.",
+				"Insulin helps glucose move from the bloodstream into body cells.",
+				"The immune system destroys insulin-producing cells in the pancreas.",
+				"When body cells do not respond properly to insulin.",
+				"Poor diet, obesity, and physical inactivity."
 			]
 		},
 		
 		{
 			type: "bankFill",
-			wordBank: vocabList.map(v => v.term),
+
+			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
 
 			items: [
-				"1. The __________ ranks foods based on how quickly they raise blood sugar.",
-				"2. __________ considers both GI and the amount of carbohydrate eaten.",
-				"3. After eating carbohydrates, __________ levels increase in the bloodstream.",
-				"4. High-fiber foods digest slowly because of their __________ content.",
-				"5. Highly __________ foods often have a higher glycemic index.",
-				"6. __________ grains contain more nutrients and fiber than refined grains.",
-				"7. Nutrients move into the bloodstream during __________.",
-				"8. __________ provides energy for body cells.",
-				"9. Stable blood sugar levels support good __________.",
-				"10. Food is broken down into smaller molecules during __________."
+				"La __________ est aussi appelée scanner.",
+				"Le __________ permet de réaliser cet examen.",
+				"Une __________ correspond à une image en coupe du corps.",
+				"Le __________ est le tissu fonctionnel du cerveau.",
+				"Un __________ correspond à une lésion du crâne ou du cerveau.",
+				"Une __________ correspond à un saignement intracrânien.",
+				"Un __________ correspond à une accumulation de sang.",
+				"L’__________ permet une acquisition continue des images.",
+				"La __________ permet d’obtenir une image tridimensionnelle.",
+				"Un __________ correspond à une altération des fonctions nerveuses."
 			],
 
 			correctWords: [
-				"glycemic index",
-				"glycemic load",
-				"blood glucose",
-				"fiber",
-				"processed food",
-				"whole grain",
-				"absorption",
-				"carbohydrate",
-				"metabolic health",
-				"digestion"
+				"tomodensitométrie",
+				"scanner",
+				"coupe tomographique",
+				"parenchyme cérébral",
+				"traumatisme crânien",
+				"hémorragie intracrânienne",
+				"hématome",
+				"acquisition hélicoïdale",
+				"reconstruction 3D",
+				"déficit neurologique"
 			]
 		},
 
 		{
 			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining why Glycemic Load is important for understanding carbohydrate intake.",
+			prompt: "Write a short paragraph explaining the difference between type 1 and type 2 diabetes.",
 			rows: 7,
-			sampleAnswer: "Glycemic load helps explain how foods affect blood sugar levels because it considers both the glycemic index and the amount of carbohydrates eaten. Foods with high glycemic load can cause large increases in blood glucose levels. Over time, frequent spikes in blood sugar may increase the risk of metabolic diseases such as type 2 diabetes."
+			sampleAnswer: "Type 1 diabetes occurs when the immune system destroys insulin-producing cells in the pancreas, preventing the body from producing insulin. People with type 1 diabetes must take insulin to regulate blood glucose levels. Type 2 diabetes occurs when the body becomes resistant to insulin or does not produce enough insulin. Lifestyle factors such as diet and physical activity often influence type 2 diabetes risk."
 		}
+
 	];
 
     // ------------------------------------------------------------
-    //  R E N D E R   (data driven)
+    //  R E N D E R   (data driven) – unchanged from template
     // ------------------------------------------------------------
     const container = document.getElementById('dynamicExercises');
     const answerDiv = document.getElementById('answerKeyDisplay');
 
-    // Use the enhanced answer key styles
     answerDiv.classList.remove('answer-panel');
     answerDiv.classList.add('answer-key-panel');
 
     function renderAll() {
-        container.innerHTML = ''; // start fresh
+        container.innerHTML = '';
 
-        // Add the only reading passage
+        // Add reading passage
         const readingDiv = document.createElement('div');
         readingDiv.className = 'reading-box';
         readingDiv.innerHTML = `<h3> ${readingPassages.r1.title}</h3>${readingPassages.r1.paragraphs.map(p => `<p>${p}</p>`).join('')}`;
@@ -252,11 +268,9 @@
             else if (ex.type === 'vocabMatch') {
                 card.innerHTML = `<div class="ex-header"><span class="ex-tag">VOCAB MATCH</span><span class="ex-title">B. Match each word to the correct definition (write the letter a‑l)</span></div>`;
                 
-                // Build definition map from items
                 const defMap = {};
                 ex.items.forEach(item => { defMap[item.correct] = item.definition; });
                 
-                // Display definitions in alphabetical order by letter
                 const letters = Object.keys(defMap).sort();
                 const defPanel = document.createElement('div');
                 defPanel.className = 'definitions-panel';
@@ -268,7 +282,6 @@
                 });
                 card.appendChild(defPanel);
 
-                // Table for terms
                 const table = document.createElement('table');
                 table.className = 'matching';
                 let tbody = '';
@@ -320,7 +333,7 @@
                     card.appendChild(div);
                 });
             }
-            // BANK FILL (vocabulary in context)
+            // BANK FILL
             else if (ex.type === 'bankFill') {
                 card.innerHTML = `<div class="ex-header"><span class="ex-tag">VOCABULARY IN CONTEXT</span></div><div class="word-bank">📦 ${ex.wordBank.join(' · ')}</div>`;
                 ex.items.forEach((sent, sIdx) => {
@@ -355,8 +368,8 @@
         exercises.forEach((ex, idx) => {
             if (ex.type === 'preview') {
                 html += `<div class="key-section"><h4>🔹 A. Preview questions</h4>`;
-                html += `<div class="key-item"><strong>1.</strong> What is the unprecedented transformation mentioned? (example)</div>`;
-                html += `<div class="key-item"><strong>2.</strong> How do campaigns distort facts? (example)</div>`;
+                html += `<div class="key-item"><strong>1.</strong> How has the way people form bonds changed? (example)</div>`;
+                html += `<div class="key-item"><strong>2.</strong> What is one controversy mentioned? (example)</div>`;
                 html += `<p class="key-note">(Open‑ended – your questions may vary, but should relate to the text.)</p>`;
                 html += `</div>`;
             }

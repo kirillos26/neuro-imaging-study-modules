@@ -1,76 +1,76 @@
 (function() {
 
-	const readingPassages = {
-		r1: {
-			title: "Understanding Fad Diets",
-			paragraphs: [
+    const readingPassages = {
+        r1: {
+            title: "Glycemic Index and Glycemic Load",
+            paragraphs: [
 
-				"[1] Fad diets are eating patterns that promise rapid weight loss or dramatic health benefits but often lack strong scientific evidence.",
+                "[1] Carbohydrates affect blood glucose levels differently depending on their chemical structure and how quickly they are digested. Scientists developed the Glycemic Index (GI) to measure how quickly a food raises blood sugar after it is eaten.",
 
-				"[2] Many fad diets eliminate certain food groups or emphasize one type of food. Examples include very low-carbohydrate diets, extremely low-fat diets, or diets focused on specific food combinations.",
+                "[2] The glycemic index ranks carbohydrate foods on a scale from 0 to 100. Foods with a high glycemic index cause blood sugar to rise quickly, while foods with a low glycemic index cause a slower, more gradual increase.",
 
-				"[3] These diets often become popular because they promise quick results. However, many of these claims are not supported by long-term research.",
+                "[3] High glycemic foods include white bread, sugary drinks, and many processed cereals. These foods are digested rapidly and release glucose quickly into the bloodstream.",
 
-				"[4] Some fad diets can lead to short-term weight loss because they reduce calorie intake. However, weight loss may not be sustainable over time.",
+                "[4] Low glycemic foods include whole grains, legumes, vegetables, and many fruits. These foods contain fiber and complex carbohydrates that slow digestion and glucose absorption.",
 
-				"[5] Restrictive diets may also lead to nutrient deficiencies if important food groups are eliminated.",
+                "[5] Although the glycemic index is useful, it does not consider how much carbohydrate is actually eaten in a serving of food. For this reason, researchers introduced the concept of Glycemic Load.",
 
-				"[6] Nutrition experts recommend balanced diets that include a variety of foods such as fruits, vegetables, whole grains, lean proteins, and healthy fats.",
+                "[6] Glycemic Load (GL) measures the impact of both the quality and the quantity of carbohydrates in food. It combines the glycemic index with the amount of carbohydrates consumed.",
 
-				"[7] Scientific research shows that long-term health depends on sustainable lifestyle habits rather than extreme diet patterns.",
+                "[7] Glycemic Load is calculated using the following formula: GL = (Glycemic Index × grams of carbohydrate) ÷ 100.",
 
-				"[8] When evaluating a diet, it is important to examine scientific evidence, nutritional balance, and potential health risks.",
+                "[8] Foods with a high glycemic load can cause large increases in blood glucose levels. Over time, frequent spikes in blood sugar may increase the risk of developing type 2 diabetes.",
 
-				"[9] Diets that promote rapid weight loss, require expensive supplements, or eliminate entire food groups should be carefully evaluated.",
+                "[9] Diets that emphasize low glycemic load foods may help improve blood sugar control and support long-term metabolic health.",
 
-				"[10] Understanding how to critically analyze diet claims helps individuals make informed decisions about nutrition and health."
-			]
-		}
-	};
+                "[10] Understanding glycemic index and glycemic load helps individuals make informed dietary choices and balance their carbohydrate intake."
+            ]
+        }
+    };
 
-	const vocabList = [{
-			term: "fad diet",
-			definition: "a diet that promises quick results but lacks scientific support"
-		},
-		{
-			term: "nutrient deficiency",
-			definition: "a lack of essential vitamins or minerals in the body"
-		},
-		{
-			term: "balanced diet",
-			definition: "a diet that includes a variety of foods and nutrients"
-		},
-		{
-			term: "restriction",
-			definition: "limiting or eliminating certain foods from the diet"
-		},
-		{
-			term: "scientific evidence",
-			definition: "information supported by scientific research and studies"
-		},
-		{
-			term: "sustainable",
-			definition: "able to be maintained long-term without harm"
-		},
-		{
-			term: "calorie",
-			definition: "a unit that measures the energy provided by food"
-		},
-		{
-			term: "nutrition",
-			definition: "the process of obtaining nutrients from food"
-		},
-		{
-			term: "health risk",
-			definition: "a factor that increases the chance of disease"
-		},
-		{
-			term: "diet claim",
-			definition: "a statement about the benefits or effects of a diet"
-		}
-	];
+    const vocabList = [{
+            term: "glycemic index",
+            definition: "a ranking of foods based on how quickly they raise blood glucose"
+        },
+        {
+            term: "glycemic load",
+            definition: "a measure that considers both GI and the amount of carbohydrates eaten"
+        },
+        {
+            term: "blood glucose",
+            definition: "the amount of sugar circulating in the bloodstream"
+        },
+        {
+            term: "digestion",
+            definition: "the process of breaking food into smaller molecules"
+        },
+        {
+            term: "absorption",
+            definition: "the movement of nutrients from the digestive tract into the bloodstream"
+        },
+        {
+            term: "processed food",
+            definition: "food that has been altered from its natural state"
+        },
+        {
+            term: "whole grain",
+            definition: "a grain that contains all parts of the grain kernel"
+        },
+        {
+            term: "fiber",
+            definition: "a carbohydrate that cannot be digested"
+        },
+        {
+            term: "carbohydrate",
+            definition: "a macronutrient that provides energy"
+        },
+        {
+            term: "metabolic health",
+            definition: "the body's ability to regulate blood sugar and energy use"
+        }
+    ];
 
-	const exercises = [
+    const exercises = [
 
 		{
 			type: "preview",
@@ -79,7 +79,7 @@
 			numberOfFields: 2,
 			rows: 2
 		},
-
+		
 		{
 			type: "vocabMatch",
 			readingId: "r1",
@@ -100,15 +100,16 @@
 
 			})()
 		},
+
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "1. What is a fad diet?",
+			question: "1. What does the Glycemic Index measure?",
 			options: [
-				"A scientifically proven long-term eating pattern",
-				"A diet that promises quick results without strong evidence",
-				"A diet recommended by doctors",
-				"A diet based on balanced nutrition"
+				"Fat content of foods",
+				"How quickly foods raise blood sugar",
+				"Vitamin content",
+				"Protein digestion"
 			],
 			correctIndex: 1
 		},
@@ -116,12 +117,12 @@
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "2. Why do fad diets often cause short-term weight loss?",
+			question: "2. Which food usually has a high Glycemic Index?",
 			options: [
-				"They increase vitamin intake",
-				"They reduce calorie intake",
-				"They increase muscle mass",
-				"They increase fiber intake"
+				"Beans",
+				"White bread",
+				"Vegetables",
+				"Lentils"
 			],
 			correctIndex: 1
 		},
@@ -129,100 +130,87 @@
 		{
 			type: "mcq",
 			readingId: "r1",
-			question: "3. What is a major risk of restrictive diets?",
+			question: "3. What does Glycemic Load measure?",
 			options: [
-				"Increased muscle growth",
-				"Nutrient deficiencies",
-				"Improved digestion",
-				"Increased energy levels"
+				"Only the glycemic index",
+				"Only carbohydrate quality",
+				"GI and amount of carbohydrates eaten",
+				"Protein and fat intake"
 			],
-			correctIndex: 1
-		},
-
-		{
-			type: "mcq",
-			readingId: "r1",
-			question: "4. What should be examined when evaluating a diet?",
-			options: [
-				"Only weight loss speed",
-				"Scientific evidence and nutritional balance",
-				"Advertising claims",
-				"Social media popularity"
-			],
-			correctIndex: 1
+			correctIndex: 2
 		},
 
 		{
 			type: "truefalse",
 			readingId: "r1",
 			statements: [
-				"1. Fad diets usually promise rapid weight loss.",
-				"2. Many fad diet claims lack scientific evidence.",
-				"3. Balanced diets include a variety of food groups.",
-				"4. Restrictive diets can lead to nutrient deficiencies.",
-				"5. Sustainable lifestyle habits are important for long-term health."
+				"1. Glycemic Index measures how quickly foods raise blood sugar.",
+				"2. High GI foods digest slowly.",
+				"3. Glycemic Load includes portion size.",
+				"4. Whole grains often have lower GI than processed grains.",
+				"5. Frequent blood sugar spikes may increase diabetes risk."
 			],
-			answers: [true, true, true, true, true]
+			answers: [true, false, true, true, true]
 		},
 
 		{
 			type: "shortAnswer",
 			readingId: "r1",
 			questions: [
-				"1. What is a fad diet?",
-				"2. Why are fad diets often popular?",
-				"3. What is one health risk of restrictive diets?",
-				"4. Why is a balanced diet recommended?",
-				"5. What factors should be considered when evaluating diets?"
+				"1. What is the Glycemic Index?",
+				"2. What is Glycemic Load?",
+				"3. Why is Glycemic Load more useful than Glycemic Index alone?",
+				"4. Give two examples of low GI foods.",
+				"5. Why can high glycemic diets be unhealthy?"
 			],
 
 			sampleAnswers: [
-				"A diet that promises quick results but lacks scientific evidence.",
-				"They promise rapid weight loss or dramatic health benefits.",
-				"Nutrient deficiencies due to restricted food groups.",
-				"A balanced diet provides all necessary nutrients.",
-				"Scientific evidence, nutritional balance, and health risks."
+				"A ranking that measures how quickly foods raise blood glucose levels.",
+				"A measurement that combines GI and the amount of carbohydrates eaten.",
+				"It considers both carbohydrate quality and portion size.",
+				"Examples include beans, vegetables, and whole grains.",
+				"They may cause repeated blood sugar spikes and increase disease risk."
 			]
 		},
 		
 		{
-		type:"bankFill",
-		wordBank:vocabList.map(v=>v.term),
+			type: "bankFill",
 
-		items:[
-		"1. A __________ promises quick results without strong scientific support.",
-		"2. Eliminating entire food groups is a form of dietary __________.",
-		"3. Lack of vitamins or minerals can lead to a __________.",
-		"4. A __________ includes a variety of foods and nutrients.",
-		"5. Nutrition recommendations should be based on __________.",
-		"6. A diet must be __________ to maintain long-term health.",
-		"7. Food provides energy measured in __________.",
-		"8. __________ is the study of nutrients and food.",
-		"9. Certain diets may increase a __________ for health problems.",
-		"10. Advertising often makes exaggerated __________ about diet benefits."
-		],
+			wordBank: [...vocabList.map(v => v.term)].sort(() => Math.random() - 0.5),
 
-		correctWords:[
-		"fad diet",
-		"restriction",
-		"nutrient deficiency",
-		"balanced diet",
-		"scientific evidence",
-		"sustainable",
-		"calorie",
-		"nutrition",
-		"health risk",
-		"diet claim"
-		]
+			items: [
+				"La __________ étudie les mouvements microscopiques de l’eau.",
+				"Le __________ correspond au déplacement aléatoire des molécules.",
+				"La __________ correspond au mouvement normal de l’eau.",
+				"La __________ correspond à une limitation de ce mouvement.",
+				"Un __________ correspond à l’obstruction d’un vaisseau cérébral.",
+				"L’__________ correspond au gonflement des cellules.",
+				"Le __________ mesure la diffusion des molécules d’eau.",
+				"La __________ correspond à la circulation du sang dans les tissus.",
+				"La __________ correspond à une zone cérébrale encore récupérable.",
+				"L’__________ correspond à une diminution de l’apport sanguin."
+			],
+
+			correctWords: [
+				"diffusion",
+				"mouvement brownien",
+				"diffusion libre",
+				"diffusion restreinte",
+				"AVC ischémique",
+				"œdème cytotoxique",
+				"coefficient ADC",
+				"perfusion",
+				"pénombre ischémique",
+				"ischémie"
+			]
 		},
 
 		{
 			type: "paragraphResponse",
-			prompt: "Write a short paragraph explaining why fad diets are often not recommended by nutrition experts.",
+			prompt: "Write a short paragraph explaining why Glycemic Load is important for understanding carbohydrate intake.",
 			rows: 7,
-			sampleAnswer: "Fad diets are often not recommended because they promise rapid weight loss without strong scientific evidence. Many fad diets eliminate important food groups and can lead to nutrient deficiencies. Although they may cause short-term weight loss, the results are often not sustainable. Nutrition experts recommend balanced diets that include a variety of foods and support long-term health."
+			sampleAnswer: "Glycemic load helps explain how foods affect blood sugar levels because it considers both the glycemic index and the amount of carbohydrates eaten. Foods with high glycemic load can cause large increases in blood glucose levels. Over time, frequent spikes in blood sugar may increase the risk of metabolic diseases such as type 2 diabetes."
 		}
-
 	];
 
     // ------------------------------------------------------------
